@@ -1,0 +1,81 @@
+{
+  "method": "regenerated_from_vlmap_features_not_from_old_overview_images",
+  "queries": {
+    "doorway": {
+      "goal_xy": [
+        5.279983345878783,
+        -5.075390530780577
+      ],
+      "goal_rc": [
+        22,
+        305
+      ],
+      "path_success": true,
+      "path_cells": 404,
+      "target_info": {
+        "threshold": 0.27324991121888165,
+        "component_area": 114,
+        "mean_similarity": 0.28436174988746643,
+        "max_similarity": 0.2961963713169098,
+        "selection": "best_connected_component"
+      }
+    },
+    "table": {
+      "goal_xy": [
+        5.579983345878784,
+        -2.425390530780577
+      ],
+      "goal_rc": [
+        75,
+        311
+      ],
+      "path_success": true,
+      "path_cells": 396,
+      "target_info": {
+        "threshold": 0.30064726889133453,
+        "component_area": 53,
+        "mean_similarity": 0.3043304681777954,
+        "max_similarity": 0.30966871976852417,
+        "selection": "best_connected_component"
+      }
+    },
+    "chair": {
+      "goal_xy": [
+        -7.570016654121217,
+        -4.575390530780577
+      ],
+      "goal_rc": [
+        32,
+        48
+      ],
+      "path_success": true,
+      "path_cells": 85,
+      "target_info": {
+        "threshold": 0.30070929065346724,
+        "component_area": 96,
+        "mean_similarity": 0.3088489770889282,
+        "max_similarity": 0.3235604166984558,
+        "selection": "best_connected_component"
+      }
+    },
+    "soccer ball": {
+      "goal_xy": [
+        -2.970016654121217,
+        -2.425390530780577
+      ],
+      "goal_rc": [
+        75,
+        140
+      ],
+      "path_success": true,
+      "path_cells": 9,
+      "target_info": {
+        "threshold": 0.295024921000004,
+        "component_area": 267,
+        "mean_similarity": 0.30718451738357544,
+        "max_similarity": 0.33870747685432434,
+        "selection": "best_connected_component"
+      }
+    }
+  }
+}

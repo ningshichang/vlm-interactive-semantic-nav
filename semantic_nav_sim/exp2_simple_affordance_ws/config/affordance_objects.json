@@ -1,0 +1,16 @@
+{
+  "description": "Manual affordance labels for Experiment 2. Later this file can be replaced or extended by automatic shape/size-based affordance reasoning.",
+  "objects": [
+    {
+      "name": "soccer_ball",
+      "query": "soccer ball",
+      "affordance": "movable",
+      "source": "open_vocab_2d_vlmap_query",
+      "min_weight": 0.5,
+      "top_percent": 1.0,
+      "min_area_cells": 3,
+      "inflate_m": 0.25,
+      "note": "Manual rule: the soccer ball is treated as movable. A* is allowed to pass through this region in the affordance map."
+    }
+  ]
+}

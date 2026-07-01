@@ -1,0 +1,28 @@
+{
+  "label_to_id": {
+    "background": 0,
+    "chair": 1,
+    "table": 2,
+    "cabinet": 3,
+    "shelf": 4,
+    "lamp": 5,
+    "screen": 6
+  },
+  "id_to_label": {
+    "0": "background",
+    "1": "chair",
+    "2": "table",
+    "3": "cabinet",
+    "4": "shelf",
+    "5": "lamp",
+    "6": "screen"
+  },
+  "label_counts": {
+    "chair": 5,
+    "table": 2,
+    "cabinet": 12,
+    "shelf": 12,
+    "lamp": 1,
+    "screen": 2
+  }
+}

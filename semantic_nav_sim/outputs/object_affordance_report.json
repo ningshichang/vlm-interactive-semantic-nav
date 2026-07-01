@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "label": "wall",
+    "bbox_2d": [
+      0,
+      0,
+      199,
+      3
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 2,
+    "label": "wall",
+    "bbox_2d": [
+      0,
+      136,
+      199,
+      139
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 3,
+    "label": "wall",
+    "bbox_2d": [
+      0,
+      0,
+      3,
+      139
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 4,
+    "label": "wall",
+    "bbox_2d": [
+      196,
+      0,
+      199,
+      139
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 5,
+    "label": "cabinet",
+    "bbox_2d": [
+      95,
+      4,
+      105,
+      60
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 6,
+    "label": "cabinet",
+    "bbox_2d": [
+      95,
+      80,
+      105,
+      135
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 7,
+    "label": "chair",
+    "bbox_2d": [
+      94,
+      61,
+      106,
+      79
+    ],
+    "affordance": "movable",
+    "cost_value": 180
+  },
+  {
+    "id": 8,
+    "label": "table",
+    "bbox_2d": [
+      130,
+      25,
+      160,
+      45
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 9,
+    "label": "sofa",
+    "bbox_2d": [
+      35,
+      100,
+      70,
+      120
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 10,
+    "label": "box",
+    "bbox_2d": [
+      145,
+      90,
+      158,
+      104
+    ],
+    "affordance": "movable",
+    "cost_value": 180
+  }
+]

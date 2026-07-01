@@ -1,0 +1,2 @@
+object_name,query,affordance,object_cells,movable_cells_after_inflation,baseline_success,baseline_length_m,baseline_crosses_movable,affordance_success,affordance_length_m,affordance_crosses_movable,affordance_movable_hit_count,safety_margin_m
+soccer_ball,soccer ball,movable,180,656,True,22.379646455628258,False,True,11.69177848998411,True,31,0.1

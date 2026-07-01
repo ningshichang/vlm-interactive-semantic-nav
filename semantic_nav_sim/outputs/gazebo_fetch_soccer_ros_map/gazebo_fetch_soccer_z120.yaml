@@ -1,0 +1,6 @@
+image: gazebo_fetch_soccer_z120.pgm
+resolution: 0.05
+origin: [-9.995016654121217, -6.200390530780577, 0.0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196

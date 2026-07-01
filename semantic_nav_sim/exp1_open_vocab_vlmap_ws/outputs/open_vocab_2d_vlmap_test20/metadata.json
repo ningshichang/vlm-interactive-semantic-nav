@@ -1,0 +1,40 @@
+{
+  "type": "feature_based_open_vocab_2d_vlmap",
+  "description": "Each 2D grid cell stores a CLIP visual-language feature fused from RGB-D observations.",
+  "dataset_dir": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_soccer_full_rgbd",
+  "map_yaml": "../outputs/gazebo_fetch_soccer_ros_map/gazebo_fetch_soccer_z120.yaml",
+  "map_image": "/home/nsc/concept-graphs/semantic_nav_sim/outputs/gazebo_fetch_soccer_ros_map/gazebo_fetch_soccer_z120.pgm",
+  "resolution": 0.05,
+  "origin": [
+    -9.995016654121217,
+    -6.200390530780577,
+    0.0
+  ],
+  "map_shape_hw": [
+    248,
+    399
+  ],
+  "feature_dim": 512,
+  "clip_model": "ViT-B/32",
+  "frames_total": 3592,
+  "frames_used": 20,
+  "frame_stride": 20,
+  "crop_sizes": [
+    160,
+    224
+  ],
+  "crop_stride": 112,
+  "sample_step": 12,
+  "min_depth": 0.2,
+  "max_depth": 6.0,
+  "observed_cells": 10582,
+  "observed_cell_ratio": 0.10694073894413453,
+  "total_crops": 880,
+  "total_updated_cells": 49456,
+  "outputs": {
+    "vlmap_2d_features": "outputs/open_vocab_2d_vlmap_test20/vlmap_2d_features.npy",
+    "vlmap_2d_weights": "outputs/open_vocab_2d_vlmap_test20/vlmap_2d_weights.npy",
+    "coverage_overlay": "outputs/open_vocab_2d_vlmap_test20/coverage_overlay.png",
+    "metadata": "outputs/open_vocab_2d_vlmap_test20/metadata.json"
+  }
+}

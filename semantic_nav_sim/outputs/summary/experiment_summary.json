@@ -1,0 +1,35 @@
+[
+  {
+    "method": "Mobile base only",
+    "robot_type": "mobile_base_only",
+    "stage": "planning",
+    "success": false,
+    "path_length": null,
+    "movable_cells": null,
+    "unknown_cells": null,
+    "action_count": 0,
+    "moved_objects": ""
+  },
+  {
+    "method": "Affordance-aware planning",
+    "robot_type": "mobile_manipulator",
+    "stage": "before_interaction",
+    "success": true,
+    "path_length": 173,
+    "movable_cells": 21,
+    "unknown_cells": 0,
+    "action_count": 1,
+    "moved_objects": "chair"
+  },
+  {
+    "method": "Interactive replanning",
+    "robot_type": "mobile_manipulator",
+    "stage": "after_interaction",
+    "success": true,
+    "path_length": 175,
+    "movable_cells": 0,
+    "unknown_cells": 0,
+    "action_count": 1,
+    "moved_objects": "chair"
+  }
+]

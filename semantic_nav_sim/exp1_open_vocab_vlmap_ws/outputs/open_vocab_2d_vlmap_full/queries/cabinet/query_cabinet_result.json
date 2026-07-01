@@ -1,0 +1,51 @@
+{
+  "goal": {
+    "frame_id": "map",
+    "query": "cabinet",
+    "x": 5.279983345878783,
+    "y": -5.075390530780577,
+    "yaw": -0.22347660114063309,
+    "grid_rc": [
+      22,
+      305
+    ]
+  },
+  "semantic_target": {
+    "query": "cabinet",
+    "target_xy": [
+      6.379983345878783,
+      -5.325390530780577
+    ],
+    "target_grid_rc": [
+      17,
+      327
+    ],
+    "component_area_cells": 137,
+    "mean_similarity": 0.29333168268203735,
+    "max_similarity": 0.30684328079223633,
+    "component_center_grid_rc_float": [
+      17.21897810218978,
+      326.57664233576645
+    ]
+  },
+  "open_vocab_query": {
+    "clip_model": "ViT-B/32",
+    "prompts": [
+      "cabinet",
+      "a photo of a cabinet",
+      "a photo of the cabinet",
+      "a cropped photo of a cabinet",
+      "an indoor photo of a cabinet",
+      "a scene containing a cabinet"
+    ],
+    "top_percent": 1.5,
+    "min_weight": 1.0
+  },
+  "navigation_constraints": {
+    "safety_margin_m": 0.2,
+    "min_goal_dist_m": 0.35,
+    "max_goal_dist_m": 1.3,
+    "reachable_from_start": true,
+    "path_length_cells": 419
+  }
+}

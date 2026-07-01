@@ -1,0 +1,13 @@
+{
+  "input_semantic_dir": "outputs/gazebo_fetch_soccer_2d_semantic_map_merged_soccer",
+  "map_yaml": "outputs/gazebo_fetch_soccer_ros_map/gazebo_fetch_soccer_z120.yaml",
+  "out_dir": "outputs/gazebo_fetch_soccer_2d_semantic_map_merged_soccer_grown035_fixed",
+  "ball_id": 1,
+  "object_id": 247,
+  "grow_radius_m": 0.35,
+  "grow_radius_cells": 7,
+  "original_ball_cells": 110,
+  "grown_occupied_cells": 408,
+  "final_ball_cells": 409,
+  "note": "Fixed y-axis flip between ROS grid coordinates and image coordinates. Purple=original ball, green=grown occupied cells."
+}

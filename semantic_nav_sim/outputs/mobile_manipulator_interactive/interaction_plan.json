@@ -1,0 +1,46 @@
+{
+  "robot_type": "mobile_manipulator",
+  "start_grid": [
+    20,
+    70
+  ],
+  "goal_grid": [
+    180,
+    70
+  ],
+  "initial_semantic_planning": {
+    "success": true,
+    "path_length": 173,
+    "movable_cells": 21,
+    "unknown_cells": 0
+  },
+  "crossed_movable_objects": [
+    {
+      "id": 6,
+      "label": "chair",
+      "bbox_2d_projected": [
+        90,
+        44,
+        110,
+        64
+      ],
+      "hit_cell_count": 21,
+      "action": "move_object_out_of_path"
+    }
+  ],
+  "actions": [
+    {
+      "action_type": "move_object",
+      "object_id": 6,
+      "label": "chair",
+      "reason": "object lies on the planned path and is movable",
+      "expected_effect": "clear the path and replan"
+    }
+  ],
+  "replanning_after_interaction": {
+    "success": true,
+    "path_length": 175,
+    "movable_cells": 0,
+    "unknown_cells": 0
+  }
+}

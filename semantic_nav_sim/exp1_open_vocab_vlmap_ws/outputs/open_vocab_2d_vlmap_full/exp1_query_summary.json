@@ -1,0 +1,154 @@
+{
+  "doorway": {
+    "goal": {
+      "frame_id": "map",
+      "query": "doorway",
+      "x": 5.279983345878783,
+      "y": -5.075390530780577,
+      "yaw": -0.5191461142465227,
+      "grid_rc": [
+        22,
+        305
+      ]
+    },
+    "semantic_target": {
+      "query": "doorway",
+      "target_xy": [
+        5.979983345878784,
+        -5.475390530780578
+      ],
+      "target_grid_rc": [
+        14,
+        319
+      ],
+      "component_area_cells": 114,
+      "mean_similarity": 0.28436174988746643,
+      "max_similarity": 0.2961963713169098,
+      "component_center_grid_rc_float": [
+        13.833333333333334,
+        319.17543859649123
+      ]
+    },
+    "navigation_constraints": {
+      "safety_margin_m": 0.2,
+      "min_goal_dist_m": 0.35,
+      "max_goal_dist_m": 1.3,
+      "reachable_from_start": true,
+      "path_length_cells": 419
+    }
+  },
+  "table": {
+    "goal": {
+      "frame_id": "map",
+      "query": "table",
+      "x": 5.579983345878784,
+      "y": -2.425390530780577,
+      "yaw": 0.08314123188844098,
+      "grid_rc": [
+        75,
+        311
+      ]
+    },
+    "semantic_target": {
+      "query": "table",
+      "target_xy": [
+        6.179983345878783,
+        -2.375390530780577
+      ],
+      "target_grid_rc": [
+        76,
+        323
+      ],
+      "component_area_cells": 53,
+      "mean_similarity": 0.304330438375473,
+      "max_similarity": 0.30966877937316895,
+      "component_center_grid_rc_float": [
+        76.11320754716981,
+        323.2830188679245
+      ]
+    },
+    "navigation_constraints": {
+      "safety_margin_m": 0.2,
+      "min_goal_dist_m": 0.35,
+      "max_goal_dist_m": 1.3,
+      "reachable_from_start": true,
+      "path_length_cells": 406
+    }
+  },
+  "chair": {
+    "goal": {
+      "frame_id": "map",
+      "query": "chair",
+      "x": -7.570016654121217,
+      "y": -4.575390530780577,
+      "yaw": 2.99969559898563,
+      "grid_rc": [
+        32,
+        48
+      ]
+    },
+    "semantic_target": {
+      "query": "chair",
+      "target_xy": [
+        -8.270016654121218,
+        -4.475390530780578
+      ],
+      "target_grid_rc": [
+        34,
+        34
+      ],
+      "component_area_cells": 96,
+      "mean_similarity": 0.3088489770889282,
+      "max_similarity": 0.32356029748916626,
+      "component_center_grid_rc_float": [
+        33.552083333333336,
+        34.395833333333336
+      ]
+    },
+    "navigation_constraints": {
+      "safety_margin_m": 0.2,
+      "min_goal_dist_m": 0.35,
+      "max_goal_dist_m": 1.3,
+      "reachable_from_start": true,
+      "path_length_cells": 88
+    }
+  },
+  "soccer ball": {
+    "goal": {
+      "frame_id": "map",
+      "query": "soccer ball",
+      "x": -2.970016654121217,
+      "y": -2.425390530780577,
+      "yaw": -2.7430702079233726,
+      "grid_rc": [
+        75,
+        140
+      ]
+    },
+    "semantic_target": {
+      "query": "soccer ball",
+      "target_xy": [
+        -3.920016654121217,
+        -2.8253905307805773
+      ],
+      "target_grid_rc": [
+        67,
+        121
+      ],
+      "component_area_cells": 267,
+      "mean_similarity": 0.30718451738357544,
+      "max_similarity": 0.3387075662612915,
+      "component_center_grid_rc_float": [
+        67.4307116104869,
+        120.83520599250936
+      ]
+    },
+    "navigation_constraints": {
+      "safety_margin_m": 0.2,
+      "min_goal_dist_m": 0.35,
+      "max_goal_dist_m": 1.3,
+      "reachable_from_start": true,
+      "path_length_cells": 9
+    }
+  }
+}

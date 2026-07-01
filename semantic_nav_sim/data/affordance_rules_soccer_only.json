@@ -1,0 +1,31 @@
+{
+  "class_values": {
+    "free": 0,
+    "movable": 1,
+    "obstacle": 2,
+    "unknown": 3
+  },
+  "cost_values": {
+    "free": 0,
+    "movable": 120,
+    "obstacle": 254,
+    "unknown": 80
+  },
+  "labels": {
+    "background": "free",
+    "ball": "movable",
+    "football": "movable",
+    "soccer ball": "movable",
+    "sports ball": "movable",
+    "basketball": "movable"
+  },
+  "label_affordance": {
+    "background": "free",
+    "ball": "movable",
+    "football": "movable",
+    "soccer ball": "movable",
+    "sports ball": "movable",
+    "basketball": "movable"
+  },
+  "default_affordance": "obstacle"
+}

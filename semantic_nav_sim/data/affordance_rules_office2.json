@@ -1,0 +1,12 @@
+{
+  "mobile_base_only": {
+    "passable": ["floor", "carpet", "rug", "mat"],
+    "movable": [],
+    "obstacle": ["chair", "stool", "box", "table", "desk", "sofa", "cabinet", "dresser", "door"]
+  },
+  "mobile_manipulator": {
+    "passable": ["floor", "carpet", "rug", "mat"],
+    "movable": ["chair", "stool", "box"],
+    "obstacle": ["table", "desk", "sofa", "cabinet", "dresser", "door"]
+  }
+}

@@ -1,0 +1,40 @@
+goal:
+  frame_id: map
+  query: chair
+  x: -7.570016654121217
+  y: -4.575390530780577
+  yaw: 2.99969559898563
+  grid_rc:
+  - 32
+  - 48
+semantic_target:
+  query: chair
+  target_xy:
+  - -8.270016654121218
+  - -4.475390530780578
+  target_grid_rc:
+  - 34
+  - 34
+  component_area_cells: 96
+  mean_similarity: 0.3088489770889282
+  max_similarity: 0.32356029748916626
+  component_center_grid_rc_float:
+  - 33.552083333333336
+  - 34.395833333333336
+open_vocab_query:
+  clip_model: ViT-B/32
+  prompts:
+  - chair
+  - a photo of a chair
+  - a photo of the chair
+  - a cropped photo of a chair
+  - an indoor photo of a chair
+  - a scene containing a chair
+  top_percent: 1.5
+  min_weight: 1.0
+navigation_constraints:
+  safety_margin_m: 0.2
+  min_goal_dist_m: 0.35
+  max_goal_dist_m: 1.3
+  reachable_from_start: true
+  path_length_cells: 88

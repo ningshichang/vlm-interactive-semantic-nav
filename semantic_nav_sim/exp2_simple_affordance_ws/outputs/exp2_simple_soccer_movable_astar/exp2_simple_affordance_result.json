@@ -1,0 +1,80 @@
+{
+  "experiment": "exp2_simple_movable_affordance_astar",
+  "description": "Manual movable affordance is assigned to the soccer ball retrieved from the feature-based 2D VLMap. Baseline A* treats it as an obstacle; affordance A* treats it as passable.",
+  "inputs": {
+    "vlmap_dir": "../exp1_open_vocab_vlmap_ws/outputs/open_vocab_2d_vlmap_full",
+    "map_yaml": "../outputs/gazebo_fetch_soccer_ros_map/gazebo_fetch_soccer_z120.yaml",
+    "affordance_config": "config/affordance_objects.json",
+    "poses_yaml": "/home/nsc/fetch_ws/src/fetch_semantic_nav/config/soccer_start_goal_poses.yaml",
+    "fallback_goal_yaml": "../exp1_open_vocab_vlmap_ws/outputs/open_vocab_2d_vlmap_full/queries/doorway/selected_goal_doorway.yaml",
+    "object_name": "soccer_ball",
+    "movable_query": "soccer ball",
+    "clip_model": "ViT-B/32",
+    "prompts": [
+      "soccer ball",
+      "a photo of a soccer ball",
+      "a photo of the soccer ball",
+      "a cropped photo of a soccer ball",
+      "an indoor photo of a soccer ball",
+      "a scene containing a soccer ball"
+    ]
+  },
+  "map": {
+    "resolution": 0.05,
+    "origin": [
+      -9.995016654121217,
+      -6.200390530780577,
+      0.0
+    ],
+    "shape_hw": [
+      248,
+      399
+    ]
+  },
+  "manual_affordance": {
+    "object_name": "soccer_ball",
+    "query": "soccer ball",
+    "affordance": "movable",
+    "source": "open_vocab_2d_vlmap_query",
+    "inflate_m": 0.25,
+    "note": "Manual rule: the soccer ball is treated as movable. A* is allowed to pass through this region in the affordance map."
+  },
+  "retrieved_object": {
+    "component_info": {
+      "area_cells": 180,
+      "mean_similarity": 0.3268283009529114,
+      "max_similarity": 0.34511974453926086,
+      "center_grid_rc": [
+        76.20555555555555,
+        159.17777777777778
+      ],
+      "threshold": 0.30292119890451435
+    },
+    "object_cells": 180,
+    "movable_cells_after_inflation": 656
+  },
+  "planning": {
+    "start_xy": [
+      -3.3700166541212173,
+      -2.375390530780577
+    ],
+    "goal_xy": [
+      5.979983345878784,
+      -4.975390530780578
+    ],
+    "baseline_success": true,
+    "baseline_length_m": 22.379646455628258,
+    "baseline_crosses_movable": false,
+    "baseline_movable_hit_count": 0,
+    "affordance_success": true,
+    "affordance_length_m": 11.69177848998411,
+    "affordance_crosses_movable": true,
+    "affordance_movable_hit_count": 31,
+    "safety_margin_m": 0.1
+  },
+  "outputs": {
+    "query_png": "outputs/exp2_simple_soccer_movable_astar/movable_query_soccer_ball.png",
+    "plan_png": "outputs/exp2_simple_soccer_movable_astar/astar_movable_comparison.png",
+    "result_json": "outputs/exp2_simple_soccer_movable_astar/exp2_simple_affordance_result.json"
+  }
+}

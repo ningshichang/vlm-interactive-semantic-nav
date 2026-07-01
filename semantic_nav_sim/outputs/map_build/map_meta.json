@@ -1,0 +1,25 @@
+{
+  "origin_x": -6.388517437621311,
+  "origin_y": -4.034669728659333,
+  "resolution": 0.05,
+  "width": 173,
+  "height": 155,
+  "label_to_id": {
+    "free": 0,
+    "bed": 1,
+    "closet": 2,
+    "cloth": 3,
+    "drawer": 4,
+    "dresser": 5,
+    "lamp": 6,
+    "mat": 7,
+    "mirror": 8,
+    "other item": 9,
+    "picture frame": 10,
+    "pillow": 11,
+    "plant": 12,
+    "screen door": 13,
+    "vase": 14,
+    "window": 15
+  }
+}

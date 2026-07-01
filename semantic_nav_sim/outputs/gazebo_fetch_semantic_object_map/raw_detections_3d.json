@@ -1,0 +1,5737 @@
+[
+  {
+    "frame_index": 0,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000000.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000000.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.9337977766990662,
+    "xyxy": [
+      84.00238037109375,
+      253.2860107421875,
+      161.06210327148438,
+      416.85302734375
+    ],
+    "bbox_3d": {
+      "min": [
+        6.00786974756904,
+        0.034392687545999834,
+        0.05837175143781703
+      ],
+      "max": [
+        6.473640481054228,
+        0.4139189907449587,
+        0.8876801734839149
+      ]
+    },
+    "center_3d": [
+      6.240755114311634,
+      0.22415583914547926,
+      0.473025962460866
+    ],
+    "size_3d": [
+      0.46577073348518816,
+      0.37952630319895886,
+      0.8293084220460979
+    ],
+    "num_points": 452
+  },
+  {
+    "frame_index": 0,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000000.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000000.png",
+    "label": "table",
+    "raw_label": "table",
+    "confidence": 0.6799582839012146,
+    "xyxy": [
+      329.0360107421875,
+      295.77752685546875,
+      458.8375244140625,
+      372.4488525390625
+    ],
+    "bbox_3d": {
+      "min": [
+        6.3823291266456454,
+        -2.251082688799936,
+        0.05199683935731381
+      ],
+      "max": [
+        6.701960945758155,
+        -1.4788847564145915,
+        0.5096529186403091
+      ]
+    },
+    "center_3d": [
+      6.5421450362019,
+      -1.8649837226072639,
+      0.2808248789988115
+    ],
+    "size_3d": [
+      0.3196318191125096,
+      0.7721979323853445,
+      0.45765607928299534
+    ],
+    "num_points": 99
+  },
+  {
+    "frame_index": 0,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000000.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000000.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.4584071934223175,
+    "xyxy": [
+      0.038486480712890625,
+      240.08023071289062,
+      60.89166259765625,
+      377.5729064941406
+    ],
+    "bbox_3d": {
+      "min": [
+        6.622991297841435,
+        0.6702993631843022,
+        0.09523882470461886
+      ],
+      "max": [
+        7.408665487332161,
+        1.1010401414768565,
+        0.9851622628135577
+      ]
+    },
+    "center_3d": [
+      7.015828392586798,
+      0.8856697523305793,
+      0.5402005437590882
+    ],
+    "size_3d": [
+      0.7856741894907264,
+      0.4307407782925543,
+      0.8899234381089388
+    ],
+    "num_points": 241
+  },
+  {
+    "frame_index": 0,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000000.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000000.png",
+    "label": "table",
+    "raw_label": "table",
+    "confidence": 0.3254816234111786,
+    "xyxy": [
+      0.007965087890625,
+      265.9387512207031,
+      79.58908081054688,
+      436.7143859863281
+    ],
+    "bbox_3d": {
+      "min": [
+        5.8748691321287465,
+        0.602136820496775,
+        0.05928821466503753
+      ],
+      "max": [
+        6.674956662261094,
+        0.9656242842281761,
+        0.8074409847980915
+      ]
+    },
+    "center_3d": [
+      6.27491289719492,
+      0.7838805523624756,
+      0.4333645997315645
+    ],
+    "size_3d": [
+      0.8000875301323473,
+      0.3634874637314012,
+      0.7481527701330539
+    ],
+    "num_points": 80
+  },
+  {
+    "frame_index": 10,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000010.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000010.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.8376492857933044,
+    "xyxy": [
+      0.0,
+      255.95664978027344,
+      83.53324890136719,
+      433.7939453125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.015286074796711,
+        0.015667517770095715,
+        0.044857275819551345
+      ],
+      "max": [
+        6.904637401073787,
+        0.412092022031812,
+        0.900077290925297
+      ]
+    },
+    "center_3d": [
+      6.459961737935249,
+      0.21387976990095386,
+      0.47246728337242416
+    ],
+    "size_3d": [
+      0.889351326277076,
+      0.39642450426171627,
+      0.8552200151057456
+    ],
+    "num_points": 547
+  },
+  {
+    "frame_index": 10,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000010.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000010.png",
+    "label": "table",
+    "raw_label": "table",
+    "confidence": 0.6521328091621399,
+    "xyxy": [
+      274.2166442871094,
+      299.27032470703125,
+      409.9724426269531,
+      382.22674560546875
+    ],
+    "bbox_3d": {
+      "min": [
+        6.385119141290989,
+        -2.3398958687572105,
+        0.03222042921476742
+      ],
+      "max": [
+        6.989768508574006,
+        -1.4408359196674598,
+        0.5085210399264708
+      ]
+    },
+    "center_3d": [
+      6.6874438249324974,
+      -1.8903658942123351,
+      0.2703707345706191
+    ],
+    "size_3d": [
+      0.6046493672830167,
+      0.8990599490897506,
+      0.4763006107117034
+    ],
+    "num_points": 326
+  },
+  {
+    "frame_index": 10,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000010.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000010.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.34360581636428833,
+    "xyxy": [
+      9.947517395019531,
+      255.1295166015625,
+      83.39905548095703,
+      393.73553466796875
+    ],
+    "bbox_3d": {
+      "min": [
+        6.017008330182008,
+        0.005630621003662004,
+        0.23258356922601153
+      ],
+      "max": [
+        6.472564109825233,
+        0.34902067395357944,
+        0.917790737730596
+      ]
+    },
+    "center_3d": [
+      6.24478622000362,
+      0.17732564747862073,
+      0.5751871534783037
+    ],
+    "size_3d": [
+      0.455555779643225,
+      0.3433900529499174,
+      0.6852071685045845
+    ],
+    "num_points": 435
+  },
+  {
+    "frame_index": 10,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000010.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000010.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.23354053497314453,
+    "xyxy": [
+      278.5537109375,
+      255.45521545410156,
+      363.584228515625,
+      327.9512939453125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.402695306700679,
+        -1.972861455225653,
+        0.46388825533844313
+      ],
+      "max": [
+        6.861446580863856,
+        -1.4408359196674598,
+        0.5085210399264708
+      ]
+    },
+    "center_3d": [
+      6.632070943782267,
+      -1.7068486874465565,
+      0.48620464763245697
+    ],
+    "size_3d": [
+      0.45875127416317696,
+      0.5320255355581931,
+      0.04463278458802766
+    ],
+    "num_points": 91
+  },
+  {
+    "frame_index": 10,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000010.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000010.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.22658789157867432,
+    "xyxy": [
+      279.1837158203125,
+      254.37559509277344,
+      362.8509521484375,
+      327.772705078125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.4038127974947106,
+        -1.984871133871324,
+        0.46542277306977753
+      ],
+      "max": [
+        6.920071399183641,
+        -1.4456874661633594,
+        0.507968943692102
+      ]
+    },
+    "center_3d": [
+      6.661942098339176,
+      -1.7152793000173419,
+      0.48669585838093976
+    ],
+    "size_3d": [
+      0.5162586016889303,
+      0.5391836677079647,
+      0.042546170622324464
+    ],
+    "num_points": 91
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "table",
+    "raw_label": "table",
+    "confidence": 0.7424386739730835,
+    "xyxy": [
+      0.0,
+      377.67987060546875,
+      168.88128662109375,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        6.394187263021097,
+        -2.5158019792959188,
+        0.307812416661309
+      ],
+      "max": [
+        7.345938534798351,
+        -1.9586780067529834,
+        0.5024901950269827
+      ]
+    },
+    "center_3d": [
+      6.870062898909724,
+      -2.237239993024451,
+      0.4051513058441458
+    ],
+    "size_3d": [
+      0.9517512717772538,
+      0.5571239725429353,
+      0.19467777836567368
+    ],
+    "num_points": 1324
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.7064727544784546,
+    "xyxy": [
+      220.55909729003906,
+      263.7960205078125,
+      304.1641845703125,
+      369.4097900390625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.710081127606582,
+        -4.166609422331431,
+        0.10102187751756608
+      ],
+      "max": [
+        8.739790271389706,
+        -4.021767420745026,
+        0.8113835763220485
+      ]
+    },
+    "center_3d": [
+      8.724935699498143,
+      -4.094188421538229,
+      0.4562027269198073
+    ],
+    "size_3d": [
+      0.029709143783124503,
+      0.14484200158640537,
+      0.7103616988044824
+    ],
+    "num_points": 177
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.677095890045166,
+    "xyxy": [
+      220.10443115234375,
+      263.6715087890625,
+      304.30462646484375,
+      369.76953125
+    ],
+    "bbox_3d": {
+      "min": [
+        8.710081127606582,
+        -4.166609422331431,
+        0.10102187751756608
+      ],
+      "max": [
+        8.739790271389706,
+        -4.021767420745026,
+        0.8113835763220485
+      ]
+    },
+    "center_3d": [
+      8.724935699498143,
+      -4.094188421538229,
+      0.4562027269198073
+    ],
+    "size_3d": [
+      0.029709143783124503,
+      0.14484200158640537,
+      0.7103616988044824
+    ],
+    "num_points": 177
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.56717848777771,
+    "xyxy": [
+      108.37599182128906,
+      268.0329284667969,
+      220.6636199951172,
+      385.7368469238281
+    ],
+    "bbox_3d": {
+      "min": [
+        8.708551742818061,
+        -3.88439164415041,
+        0.03241749901385527
+      ],
+      "max": [
+        8.739013035114972,
+        -3.1352507651876422,
+        0.8050310362550874
+      ]
+    },
+    "center_3d": [
+      8.723782388966516,
+      -3.5098212046690263,
+      0.41872426763447135
+    ],
+    "size_3d": [
+      0.03046129229691097,
+      0.7491408789627676,
+      0.7726135372412322
+    ],
+    "num_points": 1053
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.5274558067321777,
+    "xyxy": [
+      110.1177978515625,
+      268.26507568359375,
+      219.77044677734375,
+      386.44219970703125
+    ],
+    "bbox_3d": {
+      "min": [
+        8.708589370797345,
+        -3.8754418029944206,
+        0.03227801926338403
+      ],
+      "max": [
+        8.739024169169024,
+        -3.1489990096269667,
+        0.804414397457608
+      ]
+    },
+    "center_3d": [
+      8.723806769983184,
+      -3.5122204063106937,
+      0.418346208360496
+    ],
+    "size_3d": [
+      0.030434798371679506,
+      0.726442793367454,
+      0.772136378194224
+    ],
+    "num_points": 1043
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.48878952860832214,
+    "xyxy": [
+      0.0,
+      272.029541015625,
+      109.34588623046875,
+      383.220947265625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.693743964774526,
+        -3.0187000007397398,
+        0.16778102928014427
+      ],
+      "max": [
+        8.724874132232785,
+        -2.472876251249363,
+        0.8178316237157942
+      ]
+    },
+    "center_3d": [
+      8.709309048503656,
+      -2.7457881259945514,
+      0.49280632649796924
+    ],
+    "size_3d": [
+      0.03113016745825803,
+      0.5458237494903768,
+      0.6500505944356499
+    ],
+    "num_points": 992
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.42367854714393616,
+    "xyxy": [
+      0.0,
+      272.0712585449219,
+      109.33543395996094,
+      383.2096862792969
+    ],
+    "bbox_3d": {
+      "min": [
+        8.693743964774526,
+        -3.0187000007397398,
+        0.16778102928014427
+      ],
+      "max": [
+        8.724874132232785,
+        -2.472876251249363,
+        0.8178316237157942
+      ]
+    },
+    "center_3d": [
+      8.709309048503656,
+      -2.7457881259945514,
+      0.49280632649796924
+    ],
+    "size_3d": [
+      0.03113016745825803,
+      0.5458237494903768,
+      0.6500505944356499
+    ],
+    "num_points": 992
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.3858715295791626,
+    "xyxy": [
+      445.8875732421875,
+      266.919189453125,
+      555.0416870117188,
+      403.8526611328125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.716975131706941,
+        -5.361043333636404,
+        0.03050591368786648
+      ],
+      "max": [
+        7.17115047855477,
+        -4.830120088876948,
+        0.8306279577727838
+      ]
+    },
+    "center_3d": [
+      6.944062805130855,
+      -5.095581711256676,
+      0.4305669357303251
+    ],
+    "size_3d": [
+      0.4541753468478289,
+      0.5309232447594558,
+      0.8001220440849173
+    ],
+    "num_points": 1243
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.36156725883483887,
+    "xyxy": [
+      0.0,
+      274.20819091796875,
+      40.849578857421875,
+      385.20355224609375
+    ],
+    "bbox_3d": {
+      "min": [
+        8.706125260511955,
+        -2.6296736548087534,
+        0.21841736150991953
+      ],
+      "max": [
+        8.72382077281779,
+        -2.445834744229552,
+        0.8072382092662853
+      ]
+    },
+    "center_3d": [
+      8.714973016664873,
+      -2.537754199519153,
+      0.5128277853881025
+    ],
+    "size_3d": [
+      0.017695512305834882,
+      0.18383891057920154,
+      0.5888208477563658
+    ],
+    "num_points": 384
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.3292200565338135,
+    "xyxy": [
+      343.66748046875,
+      266.33154296875,
+      389.27447509765625,
+      369.35906982421875
+    ],
+    "bbox_3d": {
+      "min": [
+        7.760338963188273,
+        -4.869854290891002,
+        0.10316987240765008
+      ],
+      "max": [
+        8.083694861287187,
+        -4.8384171879295526,
+        0.7966728786791426
+      ]
+    },
+    "center_3d": [
+      7.92201691223773,
+      -4.854135739410277,
+      0.44992137554339634
+    ],
+    "size_3d": [
+      0.32335589809891374,
+      0.031437102961449526,
+      0.6935030062714925
+    ],
+    "num_points": 317
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2509271204471588,
+    "xyxy": [
+      43.266571044921875,
+      272.4490966796875,
+      109.4287109375,
+      380.0396728515625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.706789907276162,
+        -3.0399532243646723,
+        0.18291030611103654
+      ],
+      "max": [
+        8.725185744356672,
+        -2.6987671949791077,
+        0.8065206130753175
+      ]
+    },
+    "center_3d": [
+      8.715987825816416,
+      -2.86936020967189,
+      0.49471545959317703
+    ],
+    "size_3d": [
+      0.018395837080509736,
+      0.34118602938556464,
+      0.623610306964281
+    ],
+    "num_points": 589
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2443767488002777,
+    "xyxy": [
+      303.138916015625,
+      258.69732666015625,
+      554.9722290039062,
+      404.57440185546875
+    ],
+    "bbox_3d": {
+      "min": [
+        6.717039616275618,
+        -5.1697319894129485,
+        0.03142850229127747
+      ],
+      "max": [
+        7.844271002946034,
+        -4.829860266265369,
+        0.8764142631236861
+      ]
+    },
+    "center_3d": [
+      7.280655309610825,
+      -4.999796127839159,
+      0.4539213827074818
+    ],
+    "size_3d": [
+      1.1272313866704158,
+      0.33987172314757963,
+      0.8449857608324086
+    ],
+    "num_points": 2070
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.2402709573507309,
+    "xyxy": [
+      42.73982620239258,
+      272.42230224609375,
+      109.67335510253906,
+      380.19097900390625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.693743964774526,
+        -3.033811432875915,
+        0.18409184617785035
+      ],
+      "max": [
+        8.724874132232785,
+        -2.6895544631580712,
+        0.8068163257817437
+      ]
+    },
+    "center_3d": [
+      8.709309048503656,
+      -2.861682948016993,
+      0.495454085979797
+    ],
+    "size_3d": [
+      0.03113016745825803,
+      0.3442569697178439,
+      0.6227244796038933
+    ],
+    "num_points": 589
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.23478682339191437,
+    "xyxy": [
+      389.77020263671875,
+      267.5175476074219,
+      444.64630126953125,
+      384.0353088378906
+    ],
+    "bbox_3d": {
+      "min": [
+        7.273334766613541,
+        -4.871732055029209,
+        0.04852428749679416
+      ],
+      "max": [
+        7.707419916033407,
+        -4.83937835488462,
+        0.805143124031915
+      ]
+    },
+    "center_3d": [
+      7.490377341323474,
+      -4.855555204956914,
+      0.4268337057643546
+    ],
+    "size_3d": [
+      0.4340851494198663,
+      0.03235370014458905,
+      0.7566188365351209
+    ],
+    "num_points": 528
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.21803507208824158,
+    "xyxy": [
+      389.8446044921875,
+      267.50213623046875,
+      444.520751953125,
+      383.547119140625
+    ],
+    "bbox_3d": {
+      "min": [
+        7.273334766613541,
+        -4.871732055029209,
+        0.04852428749679416
+      ],
+      "max": [
+        7.707419916033407,
+        -4.83937835488462,
+        0.805143124031915
+      ]
+    },
+    "center_3d": [
+      7.490377341323474,
+      -4.855555204956914,
+      0.4268337057643546
+    ],
+    "size_3d": [
+      0.4340851494198663,
+      0.03235370014458905,
+      0.7566188365351209
+    ],
+    "num_points": 528
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.19617904722690582,
+    "xyxy": [
+      0.0,
+      85.29974365234375,
+      39.391632080078125,
+      252.80819702148438
+    ],
+    "bbox_3d": {
+      "min": [
+        9.195313607648512,
+        -2.8032353012558446,
+        1.0865974048674554
+      ],
+      "max": [
+        9.409477436961378,
+        -2.607578392443033,
+        1.7989532026682582
+      ]
+    },
+    "center_3d": [
+      9.302395522304945,
+      -2.7054068468494386,
+      1.4427753037678568
+    ],
+    "size_3d": [
+      0.21416382931286648,
+      0.19565690881281173,
+      0.7123557978008028
+    ],
+    "num_points": 367
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.19302107393741608,
+    "xyxy": [
+      303.9261474609375,
+      258.10986328125,
+      555.5089111328125,
+      404.435791015625
+    ],
+    "bbox_3d": {
+      "min": [
+        6.717039616275618,
+        -5.1697319894129485,
+        0.03142850229127747
+      ],
+      "max": [
+        7.844271002946034,
+        -4.829860266265369,
+        0.8764142631236861
+      ]
+    },
+    "center_3d": [
+      7.280655309610825,
+      -4.999796127839159,
+      0.4539213827074818
+    ],
+    "size_3d": [
+      1.1272313866704158,
+      0.33987172314757963,
+      0.8449857608324086
+    ],
+    "num_points": 2070
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.1763763129711151,
+    "xyxy": [
+      0.0,
+      84.5760498046875,
+      39.32792663574219,
+      251.25631713867188
+    ],
+    "bbox_3d": {
+      "min": [
+        9.195327335681817,
+        -2.803248572005045,
+        1.0937222628863617
+      ],
+      "max": [
+        9.409491815009641,
+        -2.6075912528574112,
+        1.7993646241256374
+      ]
+    },
+    "center_3d": [
+      9.30240957534573,
+      -2.7054199124312284,
+      1.4465434435059996
+    ],
+    "size_3d": [
+      0.2141644793278239,
+      0.19565731914763385,
+      0.7056423612392757
+    ],
+    "num_points": 363
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.17027100920677185,
+    "xyxy": [
+      169.45013427734375,
+      267.8589782714844,
+      219.923095703125,
+      379.4176330566406
+    ],
+    "bbox_3d": {
+      "min": [
+        8.70960296388077,
+        -3.911195870025487,
+        0.05420124634854062
+      ],
+      "max": [
+        8.739043345595093,
+        -3.5621146506250048,
+        0.7999019966749268
+      ]
+    },
+    "center_3d": [
+      8.724323154737931,
+      -3.7366552603252456,
+      0.4270516215117337
+    ],
+    "size_3d": [
+      0.029440381714323394,
+      0.3490812194004822,
+      0.7457007503263862
+    ],
+    "num_points": 448
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.16259002685546875,
+    "xyxy": [
+      303.8363037109375,
+      262.802734375,
+      389.3580322265625,
+      371.388427734375
+    ],
+    "bbox_3d": {
+      "min": [
+        7.800762481891374,
+        -4.870327627277247,
+        0.08525432065814276
+      ],
+      "max": [
+        8.09182010860795,
+        -4.838481634229417,
+        0.8256895776701143
+      ]
+    },
+    "center_3d": [
+      7.946291295249662,
+      -4.854404630753332,
+      0.45547194916412853
+    ],
+    "size_3d": [
+      0.29105762671657587,
+      0.031845993047829424,
+      0.7404352570119715
+    ],
+    "num_points": 303
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.1608017086982727,
+    "xyxy": [
+      169.849365234375,
+      268.33331298828125,
+      220.08444213867188,
+      381.29388427734375
+    ],
+    "bbox_3d": {
+      "min": [
+        8.709617394919382,
+        -3.938709483189265,
+        0.034036348272519
+      ],
+      "max": [
+        8.739108652989575,
+        -3.562088037480841,
+        0.785161533262806
+      ]
+    },
+    "center_3d": [
+      8.724363023954478,
+      -3.750398760335053,
+      0.4095989407676625
+    ],
+    "size_3d": [
+      0.029491258070192927,
+      0.37662144570842404,
+      0.751125184990287
+    ],
+    "num_points": 480
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.1594792902469635,
+    "xyxy": [
+      304.71051025390625,
+      263.634765625,
+      388.96258544921875,
+      371.799072265625
+    ],
+    "bbox_3d": {
+      "min": [
+        7.821219933755092,
+        -4.870328324469506,
+        0.07891576596344685
+      ],
+      "max": [
+        8.083694861287187,
+        -4.8384171879295526,
+        0.8170967159832787
+      ]
+    },
+    "center_3d": [
+      7.9524573975211394,
+      -4.854372756199529,
+      0.4480062409733628
+    ],
+    "size_3d": [
+      0.2624749275320948,
+      0.03191113653995359,
+      0.7381809500198319
+    ],
+    "num_points": 275
+  },
+  {
+    "frame_index": 20,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000020.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000020.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.15055909752845764,
+    "xyxy": [
+      110.19990539550781,
+      269.3760986328125,
+      169.08457946777344,
+      385.7283935546875
+    ],
+    "bbox_3d": {
+      "min": [
+        8.708514861509851,
+        -3.4888796496223327,
+        0.07706769030445904
+      ],
+      "max": [
+        8.737924331692392,
+        -3.1211684560140203,
+        0.7988872264541675
+      ]
+    },
+    "center_3d": [
+      8.723219596601123,
+      -3.3050240528181765,
+      0.4379774583793133
+    ],
+    "size_3d": [
+      0.029409470182541142,
+      0.3677111936083124,
+      0.7218195361497085
+    ],
+    "num_points": 561
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.7736912369728088,
+    "xyxy": [
+      0.030834197998046875,
+      266.1654052734375,
+      60.55996322631836,
+      386.8963623046875
+    ],
+    "bbox_3d": {
+      "min": [
+        8.698606726527203,
+        -4.819408213737531,
+        0.034035843518853026
+      ],
+      "max": [
+        8.742653439512624,
+        -4.361536881092887,
+        0.8062495440467725
+      ]
+    },
+    "center_3d": [
+      8.720630083019913,
+      -4.590472547415208,
+      0.42014269378281277
+    ],
+    "size_3d": [
+      0.04404671298542162,
+      0.4578713326446442,
+      0.7722137005279195
+    ],
+    "num_points": 600
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.7701421976089478,
+    "xyxy": [
+      0.007846832275390625,
+      266.0602111816406,
+      60.426658630371094,
+      386.5981750488281
+    ],
+    "bbox_3d": {
+      "min": [
+        8.698606726527203,
+        -4.819408213737531,
+        0.034035843518853026
+      ],
+      "max": [
+        8.742653439512624,
+        -4.361536881092887,
+        0.8062495440467725
+      ]
+    },
+    "center_3d": [
+      8.720630083019913,
+      -4.590472547415208,
+      0.42014269378281277
+    ],
+    "size_3d": [
+      0.04404671298542162,
+      0.4578713326446442,
+      0.7722137005279195
+    ],
+    "num_points": 600
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.4869564473628998,
+    "xyxy": [
+      614.1301879882812,
+      223.21875,
+      640.0,
+      454.82574462890625
+    ],
+    "bbox_3d": {
+      "min": [
+        4.637038906447029,
+        -5.497513906121282,
+        0.031430520783195304
+      ],
+      "max": [
+        4.749736212546243,
+        -5.020875392927137,
+        1.0554287924827828
+      ]
+    },
+    "center_3d": [
+      4.693387559496636,
+      -5.2591946495242095,
+      0.543429656632989
+    ],
+    "size_3d": [
+      0.11269730609921425,
+      0.4766385131941444,
+      1.0239982716995875
+    ],
+    "num_points": 444
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.4482347369194031,
+    "xyxy": [
+      60.21477127075195,
+      267.1839904785156,
+      105.21141052246094,
+      374.6371765136719
+    ],
+    "bbox_3d": {
+      "min": [
+        8.289578345037889,
+        -4.871677272305436,
+        0.05043508308022182
+      ],
+      "max": [
+        8.713003424099341,
+        -4.839518721075611,
+        0.7895170269759098
+      ]
+    },
+    "center_3d": [
+      8.501290884568615,
+      -4.855597996690523,
+      0.4199760550280658
+    ],
+    "size_3d": [
+      0.42342507906145244,
+      0.03215855122982525,
+      0.7390819438956879
+    ],
+    "num_points": 403
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.43983685970306396,
+    "xyxy": [
+      614.2059326171875,
+      224.3289794921875,
+      640.0,
+      454.1943359375
+    ],
+    "bbox_3d": {
+      "min": [
+        4.637032974223356,
+        -5.497500980536143,
+        0.03359942116465975
+      ],
+      "max": [
+        4.74973063376943,
+        -5.020857051294696,
+        1.050100931776158
+      ]
+    },
+    "center_3d": [
+      4.6933818039963935,
+      -5.25917901591542,
+      0.5418501764704089
+    ],
+    "size_3d": [
+      0.11269765954607447,
+      0.4766439292414466,
+      1.0165015106114983
+    ],
+    "num_points": 441
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.431384414434433,
+    "xyxy": [
+      60.095489501953125,
+      266.872314453125,
+      105.51824951171875,
+      373.34423828125
+    ],
+    "bbox_3d": {
+      "min": [
+        8.28958592016782,
+        -4.87151873233529,
+        0.058499945037083556
+      ],
+      "max": [
+        8.713011363332821,
+        -4.839488776421993,
+        0.7972120238989557
+      ]
+    },
+    "center_3d": [
+      8.50129864175032,
+      -4.855503754378642,
+      0.42785598446801965
+    ],
+    "size_3d": [
+      0.4234254431650015,
+      0.03202995591329749,
+      0.7387120788618722
+    ],
+    "num_points": 403
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.3009625971317291,
+    "xyxy": [
+      107.25430297851562,
+      267.7498474121094,
+      157.3709716796875,
+      381.2638244628906
+    ],
+    "bbox_3d": {
+      "min": [
+        7.7875063527009125,
+        -4.87264805160125,
+        0.06806098966887364
+      ],
+      "max": [
+        8.199146780922932,
+        -4.8404253245433075,
+        0.7957019512158561
+      ]
+    },
+    "center_3d": [
+      7.993326566811922,
+      -4.8565366880722785,
+      0.43188147044236486
+    ],
+    "size_3d": [
+      0.41164042822201985,
+      0.03222272705794271,
+      0.7276409615469824
+    ],
+    "num_points": 448
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2990054488182068,
+    "xyxy": [
+      106.96493530273438,
+      267.8865661621094,
+      157.03469848632812,
+      379.4750061035156
+    ],
+    "bbox_3d": {
+      "min": [
+        7.769099274836604,
+        -4.872681324831458,
+        0.07481195530330542
+      ],
+      "max": [
+        8.209183180184255,
+        -4.84042029983952,
+        0.8034721152815025
+      ]
+    },
+    "center_3d": [
+      7.989141227510429,
+      -4.856550812335489,
+      0.439142035292404
+    ],
+    "size_3d": [
+      0.44008390534765063,
+      0.032261024991937504,
+      0.7286601599781971
+    ],
+    "num_points": 480
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.27053871750831604,
+    "xyxy": [
+      157.70852661132812,
+      268.985595703125,
+      214.20315551757812,
+      387.370849609375
+    ],
+    "bbox_3d": {
+      "min": [
+        7.26492250168038,
+        -4.873733092497977,
+        0.06415732882528657
+      ],
+      "max": [
+        7.713047475694437,
+        -4.841333259404851,
+        0.8031867625773399
+      ]
+    },
+    "center_3d": [
+      7.488984988687409,
+      -4.8575331759514135,
+      0.43367204570131324
+    ],
+    "size_3d": [
+      0.44812497401405693,
+      0.032399833093125885,
+      0.7390294337520533
+    ],
+    "num_points": 578
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.26238200068473816,
+    "xyxy": [
+      157.54852294921875,
+      268.4149169921875,
+      214.2332763671875,
+      385.9630126953125
+    ],
+    "bbox_3d": {
+      "min": [
+        7.26492250168038,
+        -4.87316473426824,
+        0.08610566119782015
+      ],
+      "max": [
+        7.713047475694437,
+        -4.841333259404851,
+        0.8031867625773399
+      ]
+    },
+    "center_3d": [
+      7.488984988687409,
+      -4.857248996836546,
+      0.44464621188758
+    ],
+    "size_3d": [
+      0.44812497401405693,
+      0.031831474863389,
+      0.7170811013795197
+    ],
+    "num_points": 561
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.24302557110786438,
+    "xyxy": [
+      215.5327911376953,
+      266.6098937988281,
+      317.94805908203125,
+      399.0018615722656
+    ],
+    "bbox_3d": {
+      "min": [
+        6.718651769693685,
+        -5.318723840067979,
+        0.030082694129047294
+      ],
+      "max": [
+        7.170965162639016,
+        -4.842294849052812,
+        0.824922839241121
+      ]
+    },
+    "center_3d": [
+      6.94480846616635,
+      -5.0805093445603955,
+      0.42750276668508413
+    ],
+    "size_3d": [
+      0.4523133929453307,
+      0.4764289910151671,
+      0.7948401451120737
+    ],
+    "num_points": 1094
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.21258126199245453,
+    "xyxy": [
+      156.47525024414062,
+      261.2996826171875,
+      318.26702880859375,
+      399.64483642578125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.718548948859883,
+        -5.420944112711762,
+        0.03019776160635912
+      ],
+      "max": [
+        7.648487649376955,
+        -4.8415355038719845,
+        0.8492432901216139
+      ]
+    },
+    "center_3d": [
+      7.183518299118419,
+      -5.131239808291873,
+      0.4397205258639865
+    ],
+    "size_3d": [
+      0.9299387005170718,
+      0.5794086088397776,
+      0.8190455285152548
+    ],
+    "num_points": 1772
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2004217803478241,
+    "xyxy": [
+      60.7921142578125,
+      258.99981689453125,
+      318.344482421875,
+      399.70367431640625
+    ],
+    "bbox_3d": {
+      "min": [
+        6.718237107854861,
+        -5.141797142056207,
+        0.030107725071827796
+      ],
+      "max": [
+        8.506532353298462,
+        -4.8309647431301235,
+        0.871021494255297
+      ]
+    },
+    "center_3d": [
+      7.612384730576662,
+      -4.986380942593165,
+      0.4505646096635624
+    ],
+    "size_3d": [
+      1.7882952454436012,
+      0.3108323989260837,
+      0.8409137691834692
+    ],
+    "num_points": 2782
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.18990635871887207,
+    "xyxy": [
+      215.5496063232422,
+      266.004150390625,
+      318.03546142578125,
+      398.84619140625
+    ],
+    "bbox_3d": {
+      "min": [
+        6.718651769693685,
+        -5.318723840067979,
+        0.030082694129047294
+      ],
+      "max": [
+        7.170965162639016,
+        -4.842294849052812,
+        0.824922839241121
+      ]
+    },
+    "center_3d": [
+      6.94480846616635,
+      -5.0805093445603955,
+      0.42750276668508413
+    ],
+    "size_3d": [
+      0.4523133929453307,
+      0.4764289910151671,
+      0.7948401451120737
+    ],
+    "num_points": 1094
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.175393745303154,
+    "xyxy": [
+      59.5946159362793,
+      266.77227783203125,
+      157.2993621826172,
+      379.82171630859375
+    ],
+    "bbox_3d": {
+      "min": [
+        7.815819736328555,
+        -4.872663957036856,
+        0.03251527969994461
+      ],
+      "max": [
+        8.68012140045847,
+        -4.839567793043661,
+        0.8022445838881204
+      ]
+    },
+    "center_3d": [
+      8.247970568393512,
+      -4.856115875040258,
+      0.4173799317940325
+    ],
+    "size_3d": [
+      0.8643016641299148,
+      0.03309616399319548,
+      0.7697293041881758
+    ],
+    "num_points": 895
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.1719965785741806,
+    "xyxy": [
+      59.557342529296875,
+      267.21722412109375,
+      157.2476806640625,
+      380.33197021484375
+    ],
+    "bbox_3d": {
+      "min": [
+        7.815812511093254,
+        -4.87264805160125,
+        0.031056830282325087
+      ],
+      "max": [
+        8.680113484314484,
+        -4.8395507227574175,
+        0.794905018241473
+      ]
+    },
+    "center_3d": [
+      8.247962997703869,
+      -4.856099387179334,
+      0.41298092426189903
+    ],
+    "size_3d": [
+      0.8643009732212299,
+      0.03309732884383276,
+      0.7638481879591479
+    ],
+    "num_points": 893
+  },
+  {
+    "frame_index": 30,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000030.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000030.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.15410828590393066,
+    "xyxy": [
+      60.512237548828125,
+      257.6790771484375,
+      318.2423400878906,
+      399.7197265625
+    ],
+    "bbox_3d": {
+      "min": [
+        6.718243516077321,
+        -5.4209486765864,
+        0.03009612460981792
+      ],
+      "max": [
+        8.506171210252102,
+        -4.83285343811906,
+        0.8775311188504553
+      ]
+    },
+    "center_3d": [
+      7.612207363164711,
+      -5.126901057352731,
+      0.4538136217301366
+    ],
+    "size_3d": [
+      1.7879276941747815,
+      0.5880952384673401,
+      0.8474349942406374
+    ],
+    "num_points": 2794
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.7185906767845154,
+    "xyxy": [
+      25.14873504638672,
+      266.02764892578125,
+      126.79059600830078,
+      388.86456298828125
+    ],
+    "bbox_3d": {
+      "min": [
+        8.710585379098006,
+        -4.71916573833707,
+        0.030570736324102565
+      ],
+      "max": [
+        8.741871853626243,
+        -4.030229082313656,
+        0.813539843172997
+      ]
+    },
+    "center_3d": [
+      8.726228616362125,
+      -4.374697410325362,
+      0.4220552897485498
+    ],
+    "size_3d": [
+      0.03128647452823685,
+      0.6889366560234143,
+      0.7829691068488944
+    ],
+    "num_points": 937
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.7032484412193298,
+    "xyxy": [
+      25.296234130859375,
+      265.68060302734375,
+      126.74821472167969,
+      387.509033203125
+    ],
+    "bbox_3d": {
+      "min": [
+        8.710593873483267,
+        -4.727189451073157,
+        0.03057597902918463
+      ],
+      "max": [
+        8.741881618260834,
+        -4.0302004717552755,
+        0.8205636702356661
+      ]
+    },
+    "center_3d": [
+      8.726237745872051,
+      -4.378694961414216,
+      0.4255698246324254
+    ],
+    "size_3d": [
+      0.03128774477756657,
+      0.6969889793178812,
+      0.7899876912064815
+    ],
+    "num_points": 945
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.59378981590271,
+    "xyxy": [
+      0.0,
+      270.32269287109375,
+      24.801794052124023,
+      400.96929931640625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.710477642903818,
+        -3.9679328111274876,
+        0.030049877433539596
+      ],
+      "max": [
+        8.739789799324843,
+        -3.8063208439597274,
+        0.7925579584815685
+      ]
+    },
+    "center_3d": [
+      8.72513372111433,
+      -3.8871268275436073,
+      0.41130391795755405
+    ],
+    "size_3d": [
+      0.029312156421024582,
+      0.16161196716776027,
+      0.7625080810480289
+    ],
+    "num_points": 296
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.5904796719551086,
+    "xyxy": [
+      0.006641387939453125,
+      270.516357421875,
+      24.899511337280273,
+      400.44049072265625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.710477642903818,
+        -3.9679328111274876,
+        0.030049877433539596
+      ],
+      "max": [
+        8.739789799324843,
+        -3.8063208439597274,
+        0.7925579584815685
+      ]
+    },
+    "center_3d": [
+      8.72513372111433,
+      -3.8871268275436073,
+      0.41130391795755405
+    ],
+    "size_3d": [
+      0.029312156421024582,
+      0.16161196716776027,
+      0.7625080810480289
+    ],
+    "num_points": 296
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.337289422750473,
+    "xyxy": [
+      126.61221313476562,
+      266.7843933105469,
+      168.6146240234375,
+      371.2189636230469
+    ],
+    "bbox_3d": {
+      "min": [
+        8.297305162275396,
+        -4.870853778132069,
+        0.07762691829819279
+      ],
+      "max": [
+        8.507412416437138,
+        -4.83905787494025,
+        0.790040174762171
+      ]
+    },
+    "center_3d": [
+      8.402358789356267,
+      -4.85495582653616,
+      0.4338335465301819
+    ],
+    "size_3d": [
+      0.21010725416174125,
+      0.03179590319181891,
+      0.7124132564639782
+    ],
+    "num_points": 206
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.3243275284767151,
+    "xyxy": [
+      127.965576171875,
+      266.4403076171875,
+      218.73812866210938,
+      378.870849609375
+    ],
+    "bbox_3d": {
+      "min": [
+        7.80909350869922,
+        -4.8718186711997795,
+        0.031525367282433825
+      ],
+      "max": [
+        8.519094420012465,
+        -4.839083588467352,
+        0.8055536798667868
+      ]
+    },
+    "center_3d": [
+      8.164093964355843,
+      -4.855451129833566,
+      0.41853952357461033
+    ],
+    "size_3d": [
+      0.7100009113132444,
+      0.032735082732427756,
+      0.774028312584353
+    ],
+    "num_points": 727
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.3234521150588989,
+    "xyxy": [
+      126.6342544555664,
+      266.55609130859375,
+      168.55569458007812,
+      371.28570556640625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.297305162275396,
+        -4.870853778132069,
+        0.07762691829819279
+      ],
+      "max": [
+        8.507412416437138,
+        -4.83905787494025,
+        0.790040174762171
+      ]
+    },
+    "center_3d": [
+      8.402358789356267,
+      -4.85495582653616,
+      0.4338335465301819
+    ],
+    "size_3d": [
+      0.21010725416174125,
+      0.03179590319181891,
+      0.7124132564639782
+    ],
+    "num_points": 206
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.3203491270542145,
+    "xyxy": [
+      126.62132263183594,
+      266.1460266113281,
+      217.9287872314453,
+      378.2322082519531
+    ],
+    "bbox_3d": {
+      "min": [
+        7.818928579446513,
+        -4.871722679579852,
+        0.03014176664672008
+      ],
+      "max": [
+        8.527270912415869,
+        -4.839098158510965,
+        0.8052396413367527
+      ]
+    },
+    "center_3d": [
+      8.173099745931191,
+      -4.855410419045409,
+      0.4176907039917364
+    ],
+    "size_3d": [
+      0.7083423329693561,
+      0.032624521068886914,
+      0.7750978746900327
+    ],
+    "num_points": 723
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.30653536319732666,
+    "xyxy": [
+      219.22653198242188,
+      268.741455078125,
+      273.3208312988281,
+      387.586181640625
+    ],
+    "bbox_3d": {
+      "min": [
+        7.26851009847163,
+        -4.873095874774483,
+        0.051804723850940704
+      ],
+      "max": [
+        7.700715581819667,
+        -4.840704980200776,
+        0.8018809542758214
+      ]
+    },
+    "center_3d": [
+      7.484612840145648,
+      -4.85690042748763,
+      0.42684283906338105
+    ],
+    "size_3d": [
+      0.4322054833480369,
+      0.03239089457370703,
+      0.7500762304248807
+    ],
+    "num_points": 544
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.30524998903274536,
+    "xyxy": [
+      219.27133178710938,
+      268.5413818359375,
+      273.6739807128906,
+      387.41937255859375
+    ],
+    "bbox_3d": {
+      "min": [
+        7.26851009847163,
+        -4.873095874774483,
+        0.051804723850940704
+      ],
+      "max": [
+        7.700715581819667,
+        -4.840704980200776,
+        0.8018809542758214
+      ]
+    },
+    "center_3d": [
+      7.484612840145648,
+      -4.85690042748763,
+      0.42684283906338105
+    ],
+    "size_3d": [
+      0.4322054833480369,
+      0.03239089457370703,
+      0.7500762304248807
+    ],
+    "num_points": 544
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.27417388558387756,
+    "xyxy": [
+      274.593505859375,
+      267.5314025878906,
+      377.062255859375,
+      399.9378967285156
+    ],
+    "bbox_3d": {
+      "min": [
+        6.718236744138085,
+        -5.31389402198057,
+        0.03488384907289577
+      ],
+      "max": [
+        7.172147036078393,
+        -4.84169937308217,
+        0.8205733352650076
+      ]
+    },
+    "center_3d": [
+      6.945191890108239,
+      -5.07779669753137,
+      0.4277285921689517
+    ],
+    "size_3d": [
+      0.45391029194030885,
+      0.4721946488983999,
+      0.7856894861921119
+    ],
+    "num_points": 1096
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2653828263282776,
+    "xyxy": [
+      219.3666534423828,
+      265.6365966796875,
+      376.98663330078125,
+      399.916259765625
+    ],
+    "bbox_3d": {
+      "min": [
+        6.718241585957576,
+        -5.265093906486673,
+        0.03151221071626842
+      ],
+      "max": [
+        7.625092362883624,
+        -4.840836003999804,
+        0.8318907248158434
+      ]
+    },
+    "center_3d": [
+      7.171666974420599,
+      -5.0529649552432385,
+      0.4317014677660559
+    ],
+    "size_3d": [
+      0.9068507769260483,
+      0.42425790248686823,
+      0.800378514099575
+    ],
+    "num_points": 1690
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2585884630680084,
+    "xyxy": [
+      170.62173461914062,
+      267.473876953125,
+      218.70217895507812,
+      380.35498046875
+    ],
+    "bbox_3d": {
+      "min": [
+        7.779556350730401,
+        -4.8718341189909955,
+        0.04322316241196544
+      ],
+      "max": [
+        8.20988818756035,
+        -4.839703530035976,
+        0.7916398508609064
+      ]
+    },
+    "center_3d": [
+      7.994722269145376,
+      -4.855768824513486,
+      0.4174315066364359
+    ],
+    "size_3d": [
+      0.43033183682995,
+      0.03213058895501941,
+      0.7484166884489409
+    ],
+    "num_points": 448
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.2528339922428131,
+    "xyxy": [
+      219.46356201171875,
+      266.92608642578125,
+      376.992919921875,
+      400.24932861328125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.718233773381356,
+        -5.2650793734398125,
+        0.031405943619008614
+      ],
+      "max": [
+        7.625083531936575,
+        -4.831095385159303,
+        0.8270396584585875
+      ]
+    },
+    "center_3d": [
+      7.171658652658966,
+      -5.048087379299558,
+      0.42922280103879806
+    ],
+    "size_3d": [
+      0.9068497585552189,
+      0.43398398828050944,
+      0.7956337148395789
+    ],
+    "num_points": 1684
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.24927854537963867,
+    "xyxy": [
+      274.52056884765625,
+      268.20501708984375,
+      377.00701904296875,
+      399.97393798828125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.718241585957576,
+        -5.313879334639481,
+        0.038621662069211915
+      ],
+      "max": [
+        7.17216369914396,
+        -4.841685420475502,
+        0.8141070120714278
+      ]
+    },
+    "center_3d": [
+      6.945202642550768,
+      -5.077782377557492,
+      0.42636433707031984
+    ],
+    "size_3d": [
+      0.4539221131863842,
+      0.47219391416397816,
+      0.7754853500022159
+    ],
+    "num_points": 1069
+  },
+  {
+    "frame_index": 40,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000040.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000040.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.1748398244380951,
+    "xyxy": [
+      169.5499267578125,
+      267.68017578125,
+      218.87808227539062,
+      381.64764404296875
+    ],
+    "bbox_3d": {
+      "min": [
+        7.760079831269666,
+        -4.871734660501021,
+        0.04181791143230229
+      ],
+      "max": [
+        8.22109996543785,
+        -4.8396965106813195,
+        0.7923040122066249
+      ]
+    },
+    "center_3d": [
+      7.9905898983537575,
+      -4.85571558559117,
+      0.4170609618194636
+    ],
+    "size_3d": [
+      0.46102013416818366,
+      0.032038149819701545,
+      0.7504861007743227
+    ],
+    "num_points": 480
+  },
+  {
+    "frame_index": 50,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000050.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000050.png",
+    "label": "table",
+    "raw_label": "table",
+    "confidence": 0.727039635181427,
+    "xyxy": [
+      244.64385986328125,
+      368.848388671875,
+      592.264892578125,
+      479.9991455078125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.413662452950879,
+        -2.51508446691883,
+        0.2510792596802096
+      ],
+      "max": [
+        7.225957304707629,
+        -1.5095933028243516,
+        0.5038692072231017
+      ]
+    },
+    "center_3d": [
+      6.819809878829254,
+      -2.012338884871591,
+      0.37747423345165565
+    ],
+    "size_3d": [
+      0.8122948517567501,
+      1.0054911640944786,
+      0.2527899475428921
+    ],
+    "num_points": 2759
+  },
+  {
+    "frame_index": 50,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000050.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000050.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.6438873410224915,
+    "xyxy": [
+      105.74053955078125,
+      91.16925048828125,
+      286.6322021484375,
+      407.0933837890625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.176037322701905,
+        -1.4634916692259403,
+        0.22659485092904397
+      ],
+      "max": [
+        8.45412449719314,
+        -0.5754073950017577,
+        1.7966530106440293
+      ]
+    },
+    "center_3d": [
+      8.315080909947522,
+      -1.019449532113849,
+      1.0116239307865367
+    ],
+    "size_3d": [
+      0.278087174491235,
+      0.8880842742241826,
+      1.5700581597149852
+    ],
+    "num_points": 4539
+  },
+  {
+    "frame_index": 50,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000050.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000050.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.6173375844955444,
+    "xyxy": [
+      373.607177734375,
+      268.48626708984375,
+      516.2744750976562,
+      383.13214111328125
+    ],
+    "bbox_3d": {
+      "min": [
+        8.694517336649401,
+        -3.0129195235982507,
+        0.1724159567733602
+      ],
+      "max": [
+        8.81297569965475,
+        -2.218003966670648,
+        0.8158259078076716
+      ]
+    },
+    "center_3d": [
+      8.753746518152075,
+      -2.615461745134449,
+      0.4941209322905159
+    ],
+    "size_3d": [
+      0.11845836300534884,
+      0.7949155569276027,
+      0.6434099510343114
+    ],
+    "num_points": 1311
+  },
+  {
+    "frame_index": 50,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000050.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000050.png",
+    "label": "lamp",
+    "raw_label": "lamp",
+    "confidence": 0.48606783151626587,
+    "xyxy": [
+      199.7218780517578,
+      0.489166259765625,
+      382.37103271484375,
+      120.70692443847656
+    ],
+    "bbox_3d": {
+      "min": [
+        7.584586014019658,
+        -1.981497489035044,
+        1.746510309837784
+      ],
+      "max": [
+        8.18123316016349,
+        -1.1988579100797618,
+        1.7993719887027542
+      ]
+    },
+    "center_3d": [
+      7.882909587091574,
+      -1.5901776995574028,
+      1.7729411492702691
+    ],
+    "size_3d": [
+      0.5966471461438321,
+      0.7826395789552822,
+      0.05286167886497006
+    ],
+    "num_points": 141
+  },
+  {
+    "frame_index": 50,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000050.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000050.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.3702811896800995,
+    "xyxy": [
+      517.9520263671875,
+      271.0335693359375,
+      640.0,
+      394.19781494140625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.70414107749372,
+        -3.8797054942252327,
+        0.09228465451225054
+      ],
+      "max": [
+        8.73414510301542,
+        -3.1559386984216786,
+        0.7922289624821854
+      ]
+    },
+    "center_3d": [
+      8.719143090254569,
+      -3.5178220963234557,
+      0.442256808497218
+    ],
+    "size_3d": [
+      0.03000402552170023,
+      0.7237667958035541,
+      0.6999443079699349
+    ],
+    "num_points": 1225
+  },
+  {
+    "frame_index": 50,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000050.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000050.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.3639090955257416,
+    "xyxy": [
+      517.9622192382812,
+      270.9600524902344,
+      640.0,
+      395.1643371582031
+    ],
+    "bbox_3d": {
+      "min": [
+        8.70414107749372,
+        -3.8797054942252327,
+        0.09228465451225054
+      ],
+      "max": [
+        8.73414510301542,
+        -3.1559386984216786,
+        0.7922289624821854
+      ]
+    },
+    "center_3d": [
+      8.719143090254569,
+      -3.5178220963234557,
+      0.442256808497218
+    ],
+    "size_3d": [
+      0.03000402552170023,
+      0.7237667958035541,
+      0.6999443079699349
+    ],
+    "num_points": 1225
+  },
+  {
+    "frame_index": 50,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000050.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000050.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.20286451280117035,
+    "xyxy": [
+      517.968017578125,
+      272.5909729003906,
+      579.147216796875,
+      388.9885559082031
+    ],
+    "bbox_3d": {
+      "min": [
+        8.704052283021932,
+        -3.472983926886999,
+        0.13902129235701377
+      ],
+      "max": [
+        8.718413155816556,
+        -3.1217444142005437,
+        0.7856970468685511
+      ]
+    },
+    "center_3d": [
+      8.711232719419243,
+      -3.297364170543771,
+      0.46235916961278245
+    ],
+    "size_3d": [
+      0.014360872794624058,
+      0.35123951268645515,
+      0.6466757545115374
+    ],
+    "num_points": 594
+  },
+  {
+    "frame_index": 50,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000050.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000050.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.17548203468322754,
+    "xyxy": [
+      580.2034301757812,
+      271.51300048828125,
+      639.9303588867188,
+      391.4036865234375
+    ],
+    "bbox_3d": {
+      "min": [
+        8.704768154275701,
+        -3.9075268871639803,
+        0.11246517585324678
+      ],
+      "max": [
+        8.733354370421567,
+        -3.5551160530218957,
+        0.7905349577336624
+      ]
+    },
+    "center_3d": [
+      8.719061262348635,
+      -3.7313214700929382,
+      0.4515000667934546
+    ],
+    "size_3d": [
+      0.028586216145866317,
+      0.35241083414208463,
+      0.6780697818804157
+    ],
+    "num_points": 578
+  },
+  {
+    "frame_index": 50,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000050.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000050.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.15044473111629486,
+    "xyxy": [
+      580.01025390625,
+      271.83966064453125,
+      640.0,
+      391.86407470703125
+    ],
+    "bbox_3d": {
+      "min": [
+        8.704768154275701,
+        -3.9075268871639803,
+        0.11246517585324678
+      ],
+      "max": [
+        8.733354370421567,
+        -3.5551160530218957,
+        0.7905349577336624
+      ]
+    },
+    "center_3d": [
+      8.719061262348635,
+      -3.7313214700929382,
+      0.4515000667934546
+    ],
+    "size_3d": [
+      0.028586216145866317,
+      0.35241083414208463,
+      0.6780697818804157
+    ],
+    "num_points": 578
+  },
+  {
+    "frame_index": 60,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000060.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000060.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.9434515833854675,
+    "xyxy": [
+      174.52508544921875,
+      265.51837158203125,
+      302.37689208984375,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        6.855172571318939,
+        0.02235138676723092,
+        0.031523372510195324
+      ],
+      "max": [
+        7.354686188109957,
+        0.7578252697228769,
+        0.8823173374489363
+      ]
+    },
+    "center_3d": [
+      7.104929379714449,
+      0.3900883282450539,
+      0.4569203549795658
+    ],
+    "size_3d": [
+      0.4995136167910177,
+      0.735473882955646,
+      0.8507939649387409
+    ],
+    "num_points": 1158
+  },
+  {
+    "frame_index": 60,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000060.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000060.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.9359937310218811,
+    "xyxy": [
+      0.0,
+      279.167236328125,
+      167.0018310546875,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        6.004454675661256,
+        0.008392462823580749,
+        0.26509645467415965
+      ],
+      "max": [
+        6.45892472031751,
+        0.7333310154296009,
+        0.8999249953611066
+      ]
+    },
+    "center_3d": [
+      6.231689697989383,
+      0.3708617391265908,
+      0.5825107250176331
+    ],
+    "size_3d": [
+      0.4544700446562544,
+      0.7249385526060201,
+      0.6348285406869469
+    ],
+    "num_points": 2180
+  },
+  {
+    "frame_index": 60,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000060.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000060.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.801149845123291,
+    "xyxy": [
+      471.2008056640625,
+      78.83255004882812,
+      640.0,
+      433.5480651855469
+    ],
+    "bbox_3d": {
+      "min": [
+        8.277703708112204,
+        -1.3173923340601446,
+        0.0371470950765056
+      ],
+      "max": [
+        8.580974917714883,
+        -0.5320685871298038,
+        1.799916729191917
+      ]
+    },
+    "center_3d": [
+      8.429339312913545,
+      -0.9247304605949742,
+      0.9185319121342113
+    ],
+    "size_3d": [
+      0.30327120960267884,
+      0.7853237469303408,
+      1.7627696341154113
+    ],
+    "num_points": 4743
+  },
+  {
+    "frame_index": 60,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000060.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000060.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.7006586194038391,
+    "xyxy": [
+      471.9790954589844,
+      79.41030883789062,
+      640.0,
+      434.8401184082031
+    ],
+    "bbox_3d": {
+      "min": [
+        8.277692759594679,
+        -1.3173988595453727,
+        0.03087201910212789
+      ],
+      "max": [
+        8.580962355922425,
+        -0.532076378285871,
+        1.798634129335762
+      ]
+    },
+    "center_3d": [
+      8.429327557758551,
+      -0.9247376189156218,
+      0.9147530742189449
+    ],
+    "size_3d": [
+      0.3032695963277465,
+      0.7853224812595018,
+      1.767762110233634
+    ],
+    "num_points": 4750
+  },
+  {
+    "frame_index": 60,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000060.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000060.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.6545657515525818,
+    "xyxy": [
+      0.05260467529296875,
+      261.9720764160156,
+      67.38707733154297,
+      379.9608459472656
+    ],
+    "bbox_3d": {
+      "min": [
+        6.597651458197016,
+        1.0840960673960396,
+        0.23620988431044498
+      ],
+      "max": [
+        7.180864858740595,
+        1.894537942630523,
+        0.8790104537870466
+      ]
+    },
+    "center_3d": [
+      6.889258158468806,
+      1.4893170050132813,
+      0.5576101690487458
+    ],
+    "size_3d": [
+      0.5832134005435785,
+      0.8104418752344835,
+      0.6428005694766016
+    ],
+    "num_points": 407
+  },
+  {
+    "frame_index": 60,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000060.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000060.png",
+    "label": "table",
+    "raw_label": "table",
+    "confidence": 0.22972533106803894,
+    "xyxy": [
+      0.0,
+      281.485107421875,
+      235.63427734375,
+      472.962646484375
+    ],
+    "bbox_3d": {
+      "min": [
+        6.006728662606242,
+        0.009085829666216627,
+        0.2843788916583291
+      ],
+      "max": [
+        6.475068638599657,
+        0.7855340573831264,
+        0.8970685790946256
+      ]
+    },
+    "center_3d": [
+      6.240898650602949,
+      0.3973099435246715,
+      0.5907237353764774
+    ],
+    "size_3d": [
+      0.46833997599341526,
+      0.7764482277169098,
+      0.6126896874362965
+    ],
+    "num_points": 2137
+  },
+  {
+    "frame_index": 70,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000070.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000070.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.9368237853050232,
+    "xyxy": [
+      213.66973876953125,
+      281.61151123046875,
+      393.54638671875,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        6.008398298382413,
+        -0.005403441403426967,
+        0.30708405643007464
+      ],
+      "max": [
+        6.45401506087331,
+        0.6661677041170375,
+        0.901365353415885
+      ]
+    },
+    "center_3d": [
+      6.231206679627862,
+      0.3303821313568053,
+      0.6042247049229799
+    ],
+    "size_3d": [
+      0.4456167624908973,
+      0.6715711455204645,
+      0.5942812969858103
+    ],
+    "num_points": 2249
+  },
+  {
+    "frame_index": 70,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000070.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000070.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.9282587170600891,
+    "xyxy": [
+      399.5399169921875,
+      269.0726318359375,
+      544.4380493164062,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        6.873047063579145,
+        -0.003113198068349643,
+        0.04007928365629265
+      ],
+      "max": [
+        7.334234798720695,
+        0.6098985524683012,
+        0.8915645739072598
+      ]
+    },
+    "center_3d": [
+      7.10364093114992,
+      0.30339267719997576,
+      0.46582192878177625
+    ],
+    "size_3d": [
+      0.4611877351415501,
+      0.6130117505366508,
+      0.8514852902509672
+    ],
+    "num_points": 1388
+  },
+  {
+    "frame_index": 70,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000070.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000070.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.7826893925666809,
+    "xyxy": [
+      73.927001953125,
+      263.18829345703125,
+      179.10830688476562,
+      450.55133056640625
+    ],
+    "bbox_3d": {
+      "min": [
+        5.651099441228527,
+        0.5967281270650406,
+        0.13140834726544603
+      ],
+      "max": [
+        6.125216403885167,
+        1.5487119880764333,
+        0.8056575088850407
+      ]
+    },
+    "center_3d": [
+      5.888157922556847,
+      1.072720057570737,
+      0.4685329280752434
+    ],
+    "size_3d": [
+      0.47411696265664016,
+      0.9519838610113927,
+      0.6742491616195947
+    ],
+    "num_points": 1027
+  },
+  {
+    "frame_index": 70,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000070.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000070.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.7659171223640442,
+    "xyxy": [
+      228.315673828125,
+      260.644775390625,
+      295.97869873046875,
+      381.6956787109375
+    ],
+    "bbox_3d": {
+      "min": [
+        6.484146251842989,
+        1.062551448887173,
+        0.27170878882585026
+      ],
+      "max": [
+        7.168665589415243,
+        1.8760525520214582,
+        0.8735639475832548
+      ]
+    },
+    "center_3d": [
+      6.826405920629115,
+      1.4693020004543156,
+      0.5726363682045525
+    ],
+    "size_3d": [
+      0.6845193375722536,
+      0.8135011031342851,
+      0.6018551587574046
+    ],
+    "num_points": 379
+  },
+  {
+    "frame_index": 70,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000070.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000070.png",
+    "label": "screen",
+    "raw_label": "tv",
+    "confidence": 0.6744295954704285,
+    "xyxy": [
+      106.19856262207031,
+      118.95036315917969,
+      228.20777893066406,
+      190.21168518066406
+    ],
+    "bbox_3d": {
+      "min": [
+        6.412948732564588,
+        3.0618993883453083,
+        1.4978137941773069
+      ],
+      "max": [
+        6.79439109538022,
+        3.0839180902593375,
+        1.79887749510322
+      ]
+    },
+    "center_3d": [
+      6.6036699139724035,
+      3.072908739302323,
+      1.6483456446402633
+    ],
+    "size_3d": [
+      0.3814423628156325,
+      0.022018701914029215,
+      0.30106370092591317
+    ],
+    "num_points": 203
+  },
+  {
+    "frame_index": 70,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000070.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000070.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.6312107443809509,
+    "xyxy": [
+      9.778640747070312,
+      267.3333435058594,
+      75.32711791992188,
+      409.9071350097656
+    ],
+    "bbox_3d": {
+      "min": [
+        5.705948670258286,
+        2.586324069683095,
+        0.031321096333810416
+      ],
+      "max": [
+        6.0846290786409485,
+        3.1043176558480976,
+        0.8199577617216358
+      ]
+    },
+    "center_3d": [
+      5.8952888744496175,
+      2.8453208627655964,
+      0.4256394290277231
+    ],
+    "size_3d": [
+      0.3786804083826629,
+      0.5179935861650025,
+      0.7886366653878254
+    ],
+    "num_points": 639
+  },
+  {
+    "frame_index": 70,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000070.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000070.png",
+    "label": "table",
+    "raw_label": "table",
+    "confidence": 0.3924946188926697,
+    "xyxy": [
+      49.643951416015625,
+      281.0509338378906,
+      456.24005126953125,
+      479.9146423339844
+    ],
+    "bbox_3d": {
+      "min": [
+        5.6510945191567,
+        -0.0003582510533941541,
+        0.10618179985192333
+      ],
+      "max": [
+        6.908796498036327,
+        1.2871557774699969,
+        0.896650036359256
+      ]
+    },
+    "center_3d": [
+      6.279945508596514,
+      0.6433987632083014,
+      0.5014159181055897
+    ],
+    "size_3d": [
+      1.2577019788796262,
+      1.287514028523391,
+      0.7904682365073327
+    ],
+    "num_points": 3765
+  },
+  {
+    "frame_index": 70,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000070.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000070.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.3155606687068939,
+    "xyxy": [
+      143.88064575195312,
+      270.39422607421875,
+      206.3316650390625,
+      370.17352294921875
+    ],
+    "bbox_3d": {
+      "min": [
+        5.889348937866711,
+        0.6429823326929462,
+        0.4206562189097127
+      ],
+      "max": [
+        6.297468611418964,
+        1.6231669147434975,
+        0.8058259979150824
+      ]
+    },
+    "center_3d": [
+      6.093408774642837,
+      1.1330746237182219,
+      0.6132411084123975
+    ],
+    "size_3d": [
+      0.4081196735522523,
+      0.9801845820505513,
+      0.38516977900536964
+    ],
+    "num_points": 182
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.8940408229827881,
+    "xyxy": [
+      322.29644775390625,
+      296.373046875,
+      561.7939453125,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        6.026010523207532,
+        -0.020502257213518282,
+        0.4711009407267479
+      ],
+      "max": [
+        6.409218284043941,
+        0.6009856957993465,
+        0.9153565523720152
+      ]
+    },
+    "center_3d": [
+      6.217614403625737,
+      0.2902417192929141,
+      0.6932287465493816
+    ],
+    "size_3d": [
+      0.3832077608364095,
+      0.6214879530128647,
+      0.4442556116452673
+    ],
+    "num_points": 2230
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.8470631837844849,
+    "xyxy": [
+      322.894775390625,
+      263.84033203125,
+      432.3531494140625,
+      430.3079833984375
+    ],
+    "bbox_3d": {
+      "min": [
+        6.762921028039532,
+        1.1740606357531942,
+        0.0363036225318496
+      ],
+      "max": [
+        7.261511107376821,
+        1.8556809273379862,
+        0.8537402380229682
+      ]
+    },
+    "center_3d": [
+      7.012216067708176,
+      1.5148707815455902,
+      0.4450219302774089
+    ],
+    "size_3d": [
+      0.4985900793372888,
+      0.681620291584792,
+      0.8174366154911186
+    ],
+    "num_points": 580
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.8041725158691406,
+    "xyxy": [
+      93.49905395507812,
+      268.986328125,
+      155.76239013671875,
+      419.4454345703125
+    ],
+    "bbox_3d": {
+      "min": [
+        5.721840945277308,
+        2.578939215895005,
+        0.03067233735981212
+      ],
+      "max": [
+        6.055907567527273,
+        3.096699526516569,
+        0.8203160813055284
+      ]
+    },
+    "center_3d": [
+      5.888874256402291,
+      2.837819371205787,
+      0.42549420933267024
+    ],
+    "size_3d": [
+      0.3340666222499644,
+      0.517760310621564,
+      0.7896437439457162
+    ],
+    "num_points": 662
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.7797906994819641,
+    "xyxy": [
+      156.76934814453125,
+      265.3043518066406,
+      272.1416015625,
+      472.1560363769531
+    ],
+    "bbox_3d": {
+      "min": [
+        5.677009712031262,
+        0.5881249725468858,
+        0.13452410618518662
+      ],
+      "max": [
+        6.151144409011735,
+        1.532114917546765,
+        0.8051501064569062
+      ]
+    },
+    "center_3d": [
+      5.914077060521499,
+      1.0601199450468255,
+      0.4698371063210464
+    ],
+    "size_3d": [
+      0.4741346969804727,
+      0.9439899449998792,
+      0.6706260002717196
+    ],
+    "num_points": 1229
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "screen",
+    "raw_label": "tv",
+    "confidence": 0.6627800464630127,
+    "xyxy": [
+      191.53933715820312,
+      112.01190185546875,
+      317.0545349121094,
+      186.57635498046875
+    ],
+    "bbox_3d": {
+      "min": [
+        6.421009103065675,
+        3.0411178149292146,
+        1.4954169647661946
+      ],
+      "max": [
+        7.277707182805237,
+        3.064982767568879,
+        1.7995348311154324
+      ]
+    },
+    "center_3d": [
+      6.849358142935456,
+      3.053050291249047,
+      1.6474758979408135
+    ],
+    "size_3d": [
+      0.8566980797395622,
+      0.023864952639664594,
+      0.3041178663492379
+    ],
+    "num_points": 465
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.5452223420143127,
+    "xyxy": [
+      547.4951171875,
+      341.33526611328125,
+      640.0,
+      479.94573974609375
+    ],
+    "bbox_3d": {
+      "min": [
+        6.426162752020602,
+        0.016336669537457604,
+        0.2961889708737294
+      ],
+      "max": [
+        6.9364922998571,
+        0.3818480095048382,
+        0.7895067775122371
+      ]
+    },
+    "center_3d": [
+      6.681327525938851,
+      0.1990923395211479,
+      0.5428478741929832
+    ],
+    "size_3d": [
+      0.5103295478364984,
+      0.3655113399673806,
+      0.49331780663850766
+    ],
+    "num_points": 804
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "table",
+    "raw_label": "table",
+    "confidence": 0.3424750864505768,
+    "xyxy": [
+      131.4014892578125,
+      288.0175476074219,
+      601.7794189453125,
+      479.8943176269531
+    ],
+    "bbox_3d": {
+      "min": [
+        5.676515333443847,
+        -0.005706025401816417,
+        0.22895184639936383
+      ],
+      "max": [
+        6.894617016238375,
+        1.275347258998835,
+        0.9133532811546407
+      ]
+    },
+    "center_3d": [
+      6.285566174841112,
+      0.6348206167985093,
+      0.5711525637770023
+    ],
+    "size_3d": [
+      1.2181016827945284,
+      1.2810532844006515,
+      0.6844014347552768
+    ],
+    "num_points": 2930
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.23928995430469513,
+    "xyxy": [
+      231.4824981689453,
+      272.08062744140625,
+      321.65875244140625,
+      382.62530517578125
+    ],
+    "bbox_3d": {
+      "min": [
+        5.889775532393999,
+        0.7003879163381688,
+        0.42052335075303715
+      ],
+      "max": [
+        6.411311236226999,
+        1.5986557658682192,
+        0.8054750222865072
+      ]
+    },
+    "center_3d": [
+      6.150543384310499,
+      1.149521841103194,
+      0.6129991865197721
+    ],
+    "size_3d": [
+      0.521535703833,
+      0.8982678495300505,
+      0.3849516715334701
+    ],
+    "num_points": 263
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.22350001335144043,
+    "xyxy": [
+      547.3174438476562,
+      276.56976318359375,
+      640.0,
+      479.9580078125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.4370842880199985,
+        0.014743640781508138,
+        0.3169281107754911
+      ],
+      "max": [
+        7.301406857108421,
+        0.5831371363880193,
+        0.8090584645317833
+      ]
+    },
+    "center_3d": [
+      6.86924557256421,
+      0.29894038858476374,
+      0.5629932876536372
+    ],
+    "size_3d": [
+      0.8643225690884222,
+      0.5683934956065112,
+      0.4921303537562922
+    ],
+    "num_points": 810
+  },
+  {
+    "frame_index": 80,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000080.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000080.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.15964913368225098,
+    "xyxy": [
+      231.2938232421875,
+      272.45269775390625,
+      295.48101806640625,
+      380.95025634765625
+    ],
+    "bbox_3d": {
+      "min": [
+        5.854108085198453,
+        0.6268527231304211,
+        0.4576299342869392
+      ],
+      "max": [
+        6.31479710898402,
+        1.4754979956351273,
+        0.8052751921311156
+      ]
+    },
+    "center_3d": [
+      6.084452597091236,
+      1.0511753593827742,
+      0.6314525632090274
+    ],
+    "size_3d": [
+      0.46068902378556675,
+      0.8486452725047062,
+      0.34764525784417644
+    ],
+    "num_points": 205
+  },
+  {
+    "frame_index": 90,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000090.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000090.png",
+    "label": "chair",
+    "raw_label": "chair",
+    "confidence": 0.8276373744010925,
+    "xyxy": [
+      134.13479614257812,
+      297.8861083984375,
+      292.3367004394531,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        6.934698904016548,
+        -0.010107334789692113,
+        0.5159186349351803
+      ],
+      "max": [
+        7.341713081068912,
+        0.38796489549336943,
+        0.9391297806222174
+      ]
+    },
+    "center_3d": [
+      7.13820599254273,
+      0.18892878035183866,
+      0.7275242077786989
+    ],
+    "size_3d": [
+      0.4070141770523641,
+      0.39807223028306155,
+      0.4232111456870371
+    ],
+    "num_points": 1795
+  },
+  {
+    "frame_index": 100,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000100.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000100.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.26653826236724854,
+    "xyxy": [
+      509.21148681640625,
+      8.214523315429688,
+      625.2727661132812,
+      252.8831329345703
+    ],
+    "bbox_3d": {
+      "min": [
+        9.300208514777646,
+        -2.7984138911013714,
+        1.1030052634293748
+      ],
+      "max": [
+        9.40550101022977,
+        -2.1949228940757752,
+        1.7999442945315733
+      ]
+    },
+    "center_3d": [
+      9.352854762503707,
+      -2.4966683925885733,
+      1.451474778980474
+    ],
+    "size_3d": [
+      0.10529249545212416,
+      0.6034909970255962,
+      0.6969390311021986
+    ],
+    "num_points": 1610
+  },
+  {
+    "frame_index": 100,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000100.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000100.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.15798111259937286,
+    "xyxy": [
+      509.12908935546875,
+      0.073028564453125,
+      639.9689331054688,
+      256.1123352050781
+    ],
+    "bbox_3d": {
+      "min": [
+        9.261031070397209,
+        -2.88312350757246,
+        1.093760803041256
+      ],
+      "max": [
+        9.406032446764222,
+        -2.2450088440694143,
+        1.7997451874645654
+      ]
+    },
+    "center_3d": [
+      9.333531758580715,
+      -2.564066175820937,
+      1.4467529952529108
+    ],
+    "size_3d": [
+      0.14500137636701282,
+      0.6381146635030457,
+      0.7059843844233094
+    ],
+    "num_points": 1819
+  },
+  {
+    "frame_index": 110,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000110.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000110.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.403703898191452,
+    "xyxy": [
+      380.07244873046875,
+      286.76666259765625,
+      639.513427734375,
+      479.98358154296875
+    ],
+    "bbox_3d": {
+      "min": [
+        8.69799133640352,
+        -3.00632899979625,
+        0.14407901992979943
+      ],
+      "max": [
+        9.159720074896917,
+        -2.228574903203789,
+        0.8518105828245652
+      ]
+    },
+    "center_3d": [
+      8.928855705650218,
+      -2.6174519515000196,
+      0.49794480137718233
+    ],
+    "size_3d": [
+      0.461728738493397,
+      0.777754096592461,
+      0.7077315628947658
+    ],
+    "num_points": 4015
+  },
+  {
+    "frame_index": 110,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000110.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000110.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.38555699586868286,
+    "xyxy": [
+      484.2132568359375,
+      291.78497314453125,
+      638.89794921875,
+      479.97406005859375
+    ],
+    "bbox_3d": {
+      "min": [
+        8.697998389106585,
+        -3.0427507059630603,
+        0.14779513692251123
+      ],
+      "max": [
+        8.740605419816454,
+        -2.303075204661712,
+        0.8286299239895478
+      ]
+    },
+    "center_3d": [
+      8.71930190446152,
+      -2.672912955312386,
+      0.4882125304560295
+    ],
+    "size_3d": [
+      0.04260703070986871,
+      0.7396755013013485,
+      0.6808347870670366
+    ],
+    "num_points": 2332
+  },
+  {
+    "frame_index": 110,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000110.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000110.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.35411107540130615,
+    "xyxy": [
+      380.4100341796875,
+      287.8768310546875,
+      639.4925537109375,
+      479.992919921875
+    ],
+    "bbox_3d": {
+      "min": [
+        8.697984283700453,
+        -3.0050289985272993,
+        0.15231348232417485
+      ],
+      "max": [
+        9.15971231079668,
+        -2.228570609970303,
+        0.8483536963329739
+      ]
+    },
+    "center_3d": [
+      8.928848297248567,
+      -2.616799804248801,
+      0.5003335893285743
+    ],
+    "size_3d": [
+      0.4617280270962265,
+      0.7764583885569962,
+      0.696040214008799
+    ],
+    "num_points": 3942
+  },
+  {
+    "frame_index": 110,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000110.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000110.png",
+    "label": "screen",
+    "raw_label": "tv",
+    "confidence": 0.21326196193695068,
+    "xyxy": [
+      0.0,
+      79.6184310913086,
+      47.04668426513672,
+      234.75131225585938
+    ],
+    "bbox_3d": {
+      "min": [
+        8.397436257793194,
+        -0.884360663449598,
+        1.0995297113168079
+      ],
+      "max": [
+        8.464323098113749,
+        -0.8219048109155588,
+        1.3222219304214986
+      ]
+    },
+    "center_3d": [
+      8.43087967795347,
+      -0.8531327371825783,
+      1.2108758208691532
+    ],
+    "size_3d": [
+      0.0668868403205547,
+      0.06245585253403918,
+      0.22269221910469073
+    ],
+    "num_points": 616
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.789516270160675,
+    "xyxy": [
+      0.16412353515625,
+      303.975830078125,
+      107.24075317382812,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        8.689371009415416,
+        -3.0389273681618643,
+        0.3234023486372831
+      ],
+      "max": [
+        8.732833358682232,
+        -2.575096646766261,
+        0.8732775845620456
+      ]
+    },
+    "center_3d": [
+      8.711102184048823,
+      -2.8070120074640625,
+      0.5983399665996644
+    ],
+    "size_3d": [
+      0.04346234926681625,
+      0.46383072139560344,
+      0.5498752359247625
+    ],
+    "num_points": 1550
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.7658030986785889,
+    "xyxy": [
+      194.09039306640625,
+      273.7520751953125,
+      237.6964111328125,
+      436.7471923828125
+    ],
+    "bbox_3d": {
+      "min": [
+        8.696364633001629,
+        -4.782017336390715,
+        0.03292484867358292
+      ],
+      "max": [
+        8.734981492789094,
+        -4.0351171514784046,
+        0.8265712550717053
+      ]
+    },
+    "center_3d": [
+      8.715673062895362,
+      -4.408567243934559,
+      0.4297480518726441
+    ],
+    "size_3d": [
+      0.03861685978746543,
+      0.7469001849123105,
+      0.7936464063981223
+    ],
+    "num_points": 558
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.7518526315689087,
+    "xyxy": [
+      194.40286254882812,
+      273.8253173828125,
+      237.5623779296875,
+      436.3033447265625
+    ],
+    "bbox_3d": {
+      "min": [
+        8.696364633001629,
+        -4.782017336390715,
+        0.03292484867358292
+      ],
+      "max": [
+        8.734981492789094,
+        -4.0351171514784046,
+        0.8265712550717053
+      ]
+    },
+    "center_3d": [
+      8.715673062895362,
+      -4.408567243934559,
+      0.4297480518726441
+    ],
+    "size_3d": [
+      0.03861685978746543,
+      0.7469001849123105,
+      0.7936464063981223
+    ],
+    "num_points": 558
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.5182228684425354,
+    "xyxy": [
+      556.304931640625,
+      75.80841064453125,
+      639.97412109375,
+      384.837158203125
+    ],
+    "bbox_3d": {
+      "min": [
+        5.95551968032288,
+        -5.560388863935183,
+        0.19439098554704937
+      ],
+      "max": [
+        6.464800417362327,
+        -5.48174051313117,
+        1.7988919503177183
+      ]
+    },
+    "center_3d": [
+      6.210160048842603,
+      -5.521064688533176,
+      0.9966414679323838
+    ],
+    "size_3d": [
+      0.5092807370394477,
+      0.07864835080401278,
+      1.604500964770669
+    ],
+    "num_points": 1754
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.48578572273254395,
+    "xyxy": [
+      107.69574737548828,
+      284.17108154296875,
+      193.62188720703125,
+      479.84002685546875
+    ],
+    "bbox_3d": {
+      "min": [
+        8.691197500895253,
+        -3.871042010960343,
+        0.03448679153061196
+      ],
+      "max": [
+        8.733714406793277,
+        -3.1189949102473333,
+        0.8591648770948601
+      ]
+    },
+    "center_3d": [
+      8.712455953844266,
+      -3.495018460603838,
+      0.44682583431273604
+    ],
+    "size_3d": [
+      0.04251690589802415,
+      0.7520471007130096,
+      0.8246780855642482
+    ],
+    "num_points": 1356
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.45645660161972046,
+    "xyxy": [
+      556.55322265625,
+      75.29226684570312,
+      639.98974609375,
+      385.03350830078125
+    ],
+    "bbox_3d": {
+      "min": [
+        5.954935583286463,
+        -5.560388863935183,
+        0.17223156589854094
+      ],
+      "max": [
+        6.464800417362327,
+        -5.481706515302379,
+        1.7988919503177183
+      ]
+    },
+    "center_3d": [
+      6.209868000324395,
+      -5.521047689618781,
+      0.9855617581081296
+    ],
+    "size_3d": [
+      0.5098648340758638,
+      0.07868234863280321,
+      1.6266603844191774
+    ],
+    "num_points": 1778
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.4185052216053009,
+    "xyxy": [
+      236.23687744140625,
+      271.8321533203125,
+      389.04534912109375,
+      401.27972412109375
+    ],
+    "bbox_3d": {
+      "min": [
+        7.815957501868595,
+        -4.87536131201605,
+        0.07835104912176372
+      ],
+      "max": [
+        8.641963538954382,
+        -4.843358748102734,
+        0.7984467787629492
+      ]
+    },
+    "center_3d": [
+      8.228960520411489,
+      -4.859360030059392,
+      0.43839891394235647
+    ],
+    "size_3d": [
+      0.8260060370857873,
+      0.03200256391331635,
+      0.7200957296411855
+    ],
+    "num_points": 1591
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.38631927967071533,
+    "xyxy": [
+      107.3138427734375,
+      284.47003173828125,
+      193.98291015625,
+      478.91424560546875
+    ],
+    "bbox_3d": {
+      "min": [
+        8.691197500895253,
+        -3.871042010960343,
+        0.03448679153061196
+      ],
+      "max": [
+        8.733714406793277,
+        -3.1189949102473333,
+        0.8591648770948601
+      ]
+    },
+    "center_3d": [
+      8.712455953844266,
+      -3.495018460603838,
+      0.44682583431273604
+    ],
+    "size_3d": [
+      0.04251690589802415,
+      0.7520471007130096,
+      0.8246780855642482
+    ],
+    "num_points": 1356
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.37764376401901245,
+    "xyxy": [
+      236.89529418945312,
+      272.4637145996094,
+      311.4529113769531,
+      399.5625915527344
+    ],
+    "bbox_3d": {
+      "min": [
+        8.278725511793803,
+        -4.875329172802987,
+        0.09045098473443614
+      ],
+      "max": [
+        8.68223344171546,
+        -4.843396986183327,
+        0.7882885626221168
+      ]
+    },
+    "center_3d": [
+      8.480479476754631,
+      -4.859363079493157,
+      0.43936977367827645
+    ],
+    "size_3d": [
+      0.4035079299216573,
+      0.031932186619659575,
+      0.6978375778876806
+    ],
+    "num_points": 756
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.3655635118484497,
+    "xyxy": [
+      236.9765625,
+      272.7396240234375,
+      312.098388671875,
+      399.83441162109375
+    ],
+    "bbox_3d": {
+      "min": [
+        8.259195396875034,
+        -4.875329172802987,
+        0.09045098473443614
+      ],
+      "max": [
+        8.68223344171546,
+        -4.843396986183327,
+        0.788443303513634
+      ]
+    },
+    "center_3d": [
+      8.470714419295248,
+      -4.859363079493157,
+      0.43944714412403507
+    ],
+    "size_3d": [
+      0.4230380448404265,
+      0.031932186619659575,
+      0.6979923187791979
+    ],
+    "num_points": 792
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2866056263446808,
+    "xyxy": [
+      391.22137451171875,
+      273.7347717285156,
+      470.64703369140625,
+      396.2791442871094
+    ],
+    "bbox_3d": {
+      "min": [
+        7.260995374773458,
+        -4.858431945599471,
+        0.1460348108140459
+      ],
+      "max": [
+        7.670963293691333,
+        -4.843226111585242,
+        0.7965671569518833
+      ]
+    },
+    "center_3d": [
+      7.4659793342323955,
+      -4.850829028592356,
+      0.4713009838829646
+    ],
+    "size_3d": [
+      0.4099679189178751,
+      0.015205834014229147,
+      0.6505323461378374
+    ],
+    "num_points": 805
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.283046156167984,
+    "xyxy": [
+      236.79295349121094,
+      272.1600341796875,
+      390.9766845703125,
+      400.6602783203125
+    ],
+    "bbox_3d": {
+      "min": [
+        7.796942217469793,
+        -4.875329172802987,
+        0.09151824050710933
+      ],
+      "max": [
+        8.64196698955915,
+        -4.843348334639772,
+        0.7922344294254677
+      ]
+    },
+    "center_3d": [
+      8.219454603514471,
+      -4.85933875372138,
+      0.44187633496628853
+    ],
+    "size_3d": [
+      0.8450247720893564,
+      0.031980838163215175,
+      0.7007161889183584
+    ],
+    "num_points": 1584
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.28286680579185486,
+    "xyxy": [
+      312.53497314453125,
+      272.4570617675781,
+      389.19940185546875,
+      400.1707458496094
+    ],
+    "bbox_3d": {
+      "min": [
+        7.771625418075478,
+        -4.875235753260236,
+        0.10459207640142887
+      ],
+      "max": [
+        8.178294798698289,
+        -4.843351890435769,
+        0.792389179559992
+      ]
+    },
+    "center_3d": [
+      7.974960108386883,
+      -4.859293821848002,
+      0.44849062798071043
+    ],
+    "size_3d": [
+      0.40666938062281144,
+      0.031883862824467535,
+      0.6877971031585631
+    ],
+    "num_points": 792
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.27790164947509766,
+    "xyxy": [
+      158.56405639648438,
+      284.94775390625,
+      193.89828491210938,
+      476.50701904296875
+    ],
+    "bbox_3d": {
+      "min": [
+        8.69127055453582,
+        -4.011835623055534,
+        0.03512790349516148
+      ],
+      "max": [
+        8.733774362192635,
+        -3.555489704308867,
+        0.8119572516422451
+      ]
+    },
+    "center_3d": [
+      8.712522458364226,
+      -3.7836626636822004,
+      0.4235425775687033
+    ],
+    "size_3d": [
+      0.04250380765681605,
+      0.45634591874666697,
+      0.7768293481470836
+    ],
+    "num_points": 579
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.2723888158798218,
+    "xyxy": [
+      108.12171936035156,
+      290.941650390625,
+      158.67567443847656,
+      479.9486083984375
+    ],
+    "bbox_3d": {
+      "min": [
+        8.704056626769262,
+        -3.4679459272651103,
+        0.16396552998215919
+      ],
+      "max": [
+        8.732892904451216,
+        -3.131102412407092,
+        0.8297367257596739
+      ]
+    },
+    "center_3d": [
+      8.718474765610239,
+      -3.299524169836101,
+      0.49685112787091656
+    ],
+    "size_3d": [
+      0.02883627768195396,
+      0.33684351485801844,
+      0.6657711957775148
+    ],
+    "num_points": 742
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2635781168937683,
+    "xyxy": [
+      108.15294647216797,
+      290.0887145996094,
+      158.84002685546875,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        8.704056626769262,
+        -3.4679459272651103,
+        0.16396552998215919
+      ],
+      "max": [
+        8.732892904451216,
+        -3.131102412407092,
+        0.8297367257596739
+      ]
+    },
+    "center_3d": [
+      8.718474765610239,
+      -3.299524169836101,
+      0.49685112787091656
+    ],
+    "size_3d": [
+      0.02883627768195396,
+      0.33684351485801844,
+      0.6657711957775148
+    ],
+    "num_points": 742
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.23482535779476166,
+    "xyxy": [
+      471.5732116699219,
+      273.09930419921875,
+      555.922119140625,
+      403.32366943359375
+    ],
+    "bbox_3d": {
+      "min": [
+        6.7595068454216065,
+        -4.87493997189708,
+        0.10765849367208458
+      ],
+      "max": [
+        7.175704377565379,
+        -4.843108202536278,
+        0.7945009433147132
+      ]
+    },
+    "center_3d": [
+      6.967605611493493,
+      -4.859024087216679,
+      0.4510797184933989
+    ],
+    "size_3d": [
+      0.4161975321437721,
+      0.03183176936080123,
+      0.6868424496426286
+    ],
+    "num_points": 888
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.2258068323135376,
+    "xyxy": [
+      312.527587890625,
+      272.7127685546875,
+      389.4656982421875,
+      400.52685546875
+    ],
+    "bbox_3d": {
+      "min": [
+        7.771625418075478,
+        -4.875235753260236,
+        0.10459207640142887
+      ],
+      "max": [
+        8.178294798698289,
+        -4.843351890435769,
+        0.792389179559992
+      ]
+    },
+    "center_3d": [
+      7.974960108386883,
+      -4.859293821848002,
+      0.44849062798071043
+    ],
+    "size_3d": [
+      0.40666938062281144,
+      0.031883862824467535,
+      0.6877971031585631
+    ],
+    "num_points": 792
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.21448197960853577,
+    "xyxy": [
+      390.6258544921875,
+      271.4038391113281,
+      555.907470703125,
+      406.3620300292969
+    ],
+    "bbox_3d": {
+      "min": [
+        6.780589956338556,
+        -4.875152491937642,
+        0.06894287148737821
+      ],
+      "max": [
+        7.633307139208769,
+        -4.843124499129638,
+        0.8066078859650221
+      ]
+    },
+    "center_3d": [
+      7.206948547773663,
+      -4.85913849553364,
+      0.43777537872620015
+    ],
+    "size_3d": [
+      0.8527171828702134,
+      0.03202799280800406,
+      0.7376650144776439
+    ],
+    "num_points": 1833
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.20945371687412262,
+    "xyxy": [
+      390.61785888671875,
+      271.50482177734375,
+      555.9365844726562,
+      406.15863037109375
+    ],
+    "bbox_3d": {
+      "min": [
+        6.780589956338556,
+        -4.875152491937642,
+        0.06894287148737821
+      ],
+      "max": [
+        7.633307139208769,
+        -4.843124499129638,
+        0.8066078859650221
+      ]
+    },
+    "center_3d": [
+      7.206948547773663,
+      -4.85913849553364,
+      0.43777537872620015
+    ],
+    "size_3d": [
+      0.8527171828702134,
+      0.03202799280800406,
+      0.7376650144776439
+    ],
+    "num_points": 1833
+  },
+  {
+    "frame_index": 120,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000120.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000120.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.15899908542633057,
+    "xyxy": [
+      471.8226623535156,
+      273.378173828125,
+      555.9124755859375,
+      403.71331787109375
+    ],
+    "bbox_3d": {
+      "min": [
+        6.7595068454216065,
+        -4.87493997189708,
+        0.10765849367208458
+      ],
+      "max": [
+        7.175704377565379,
+        -4.843108202536278,
+        0.7945009433147132
+      ]
+    },
+    "center_3d": [
+      6.967605611493493,
+      -4.859024087216679,
+      0.4510797184933989
+    ],
+    "size_3d": [
+      0.4161975321437721,
+      0.03183176936080123,
+      0.6868424496426286
+    ],
+    "num_points": 888
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.30431094765663147,
+    "xyxy": [
+      0.0,
+      261.57415771484375,
+      302.93316650390625,
+      435.62030029296875
+    ],
+    "bbox_3d": {
+      "min": [
+        6.875761881911334,
+        -4.880172915254696,
+        0.030219291095724188
+      ],
+      "max": [
+        8.35373481968384,
+        -4.835609108418317,
+        0.8678683651358055
+      ]
+    },
+    "center_3d": [
+      7.614748350797587,
+      -4.857891011836506,
+      0.4490438281157648
+    ],
+    "size_3d": [
+      1.4779729377725062,
+      0.04456380683637917,
+      0.8376490740400813
+    ],
+    "num_points": 3819
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.28937679529190063,
+    "xyxy": [
+      0.401123046875,
+      274.2459716796875,
+      141.0899200439453,
+      428.9219970703125
+    ],
+    "bbox_3d": {
+      "min": [
+        7.789410623268536,
+        -4.877731139085739,
+        0.030556951134647292
+      ],
+      "max": [
+        8.420103069084782,
+        -4.84524774778628,
+        0.8009425511778058
+      ]
+    },
+    "center_3d": [
+      8.10475684617666,
+      -4.861489443436009,
+      0.41574975115622653
+    ],
+    "size_3d": [
+      0.630692445816246,
+      0.03248339129945954,
+      0.7703856000431585
+    ],
+    "num_points": 1737
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.2864428460597992,
+    "xyxy": [
+      0.120819091796875,
+      273.83758544921875,
+      141.02862548828125,
+      427.6201171875
+    ],
+    "bbox_3d": {
+      "min": [
+        7.789406264851948,
+        -4.877744935926797,
+        0.03044731781275911
+      ],
+      "max": [
+        8.420098922280097,
+        -4.8452606570388195,
+        0.806582541324577
+      ]
+    },
+    "center_3d": [
+      8.104752593566023,
+      -4.861502796482808,
+      0.41851492956866804
+    ],
+    "size_3d": [
+      0.6306926574281491,
+      0.03248427888797778,
+      0.7761352235118179
+    ],
+    "num_points": 1745
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.28333887457847595,
+    "xyxy": [
+      0.0,
+      261.4850158691406,
+      303.0820617675781,
+      435.3708801269531
+    ],
+    "bbox_3d": {
+      "min": [
+        6.875761881911334,
+        -4.880172915254696,
+        0.030219291095724188
+      ],
+      "max": [
+        8.35373481968384,
+        -4.835609108418317,
+        0.8678683651358055
+      ]
+    },
+    "center_3d": [
+      7.614748350797587,
+      -4.857891011836506,
+      0.4490438281157648
+    ],
+    "size_3d": [
+      1.4779729377725062,
+      0.04456380683637917,
+      0.8376490740400813
+    ],
+    "num_points": 3819
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.2825411260128021,
+    "xyxy": [
+      511.3655090332031,
+      228.39303588867188,
+      621.88037109375,
+      374.5951843261719
+    ],
+    "bbox_3d": {
+      "min": [
+        4.449977187325884,
+        -5.0868554017639465,
+        0.06980265712690659
+      ],
+      "max": [
+        4.919937271125202,
+        -4.370892626620796,
+        1.066428811621638
+      ]
+    },
+    "center_3d": [
+      4.684957229225543,
+      -4.728874014192371,
+      0.5681157343742723
+    ],
+    "size_3d": [
+      0.4699600837993181,
+      0.7159627751431508,
+      0.9966261544947315
+    ],
+    "num_points": 416
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.235785111784935,
+    "xyxy": [
+      142.652099609375,
+      265.4388427734375,
+      302.8424072265625,
+      411.52410888671875
+    ],
+    "bbox_3d": {
+      "min": [
+        6.788317943977377,
+        -4.879381649903869,
+        0.03126266532161792
+      ],
+      "max": [
+        7.640858844270804,
+        -4.845868381310724,
+        0.8397333903432971
+      ]
+    },
+    "center_3d": [
+      7.214588394124091,
+      -4.862625015607296,
+      0.4354980278324575
+    ],
+    "size_3d": [
+      0.8525409002934268,
+      0.033513268593145185,
+      0.8084707250216792
+    ],
+    "num_points": 1921
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.22018767893314362,
+    "xyxy": [
+      0.000560760498046875,
+      274.60791015625,
+      49.23008728027344,
+      429.2979736328125
+    ],
+    "bbox_3d": {
+      "min": [
+        8.239246705264318,
+        -4.877412965344027,
+        0.0470531997660486
+      ],
+      "max": [
+        8.460583048574378,
+        -4.845238058528171,
+        0.8019564455006889
+      ]
+    },
+    "center_3d": [
+      8.349914876919348,
+      -4.861325511936099,
+      0.42450482263336875
+    ],
+    "size_3d": [
+      0.22133634331006036,
+      0.032174906815855664,
+      0.7549032457346403
+    ],
+    "num_points": 660
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.21986278891563416,
+    "xyxy": [
+      0.016117095947265625,
+      275.69580078125,
+      49.272769927978516,
+      429.96795654296875
+    ],
+    "bbox_3d": {
+      "min": [
+        8.239250883613634,
+        -4.877439460893371,
+        0.04126345940104903
+      ],
+      "max": [
+        8.460587179606748,
+        -4.8452251864305,
+        0.7963381059878785
+      ]
+    },
+    "center_3d": [
+      8.349919031610192,
+      -4.8613323236619355,
+      0.41880078269446375
+    ],
+    "size_3d": [
+      0.22133629599311355,
+      0.03221427446287173,
+      0.7550746465868294
+    ],
+    "num_points": 660
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.21577471494674683,
+    "xyxy": [
+      141.490478515625,
+      273.41827392578125,
+      224.61636352539062,
+      410.43084716796875
+    ],
+    "bbox_3d": {
+      "min": [
+        7.2645923506070815,
+        -4.877991202378013,
+        0.06641016763678664
+      ],
+      "max": [
+        7.681398603366639,
+        -4.845836092256,
+        0.8002279993826603
+      ]
+    },
+    "center_3d": [
+      7.47299547698686,
+      -4.861913647317007,
+      0.4333190835097235
+    ],
+    "size_3d": [
+      0.4168062527595575,
+      0.03215511012201233,
+      0.7338178317458737
+    ],
+    "num_points": 936
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.20888125896453857,
+    "xyxy": [
+      224.97543334960938,
+      270.4286804199219,
+      302.7672424316406,
+      402.1455993652344
+    ],
+    "bbox_3d": {
+      "min": [
+        6.761161578958293,
+        -4.878372255342578,
+        0.062462610164569554
+      ],
+      "max": [
+        7.182047103527318,
+        -4.835785350277419,
+        0.8078944551861686
+      ]
+    },
+    "center_3d": [
+      6.971604341242806,
+      -4.8570788028099985,
+      0.4351785326753691
+    ],
+    "size_3d": [
+      0.42088552456902484,
+      0.04258690506515883,
+      0.7454318450215991
+    ],
+    "num_points": 836
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2058863788843155,
+    "xyxy": [
+      141.34646606445312,
+      272.8702392578125,
+      224.38861083984375,
+      410.268798828125
+    ],
+    "bbox_3d": {
+      "min": [
+        7.2645923506070815,
+        -4.877991202378013,
+        0.06641016763678664
+      ],
+      "max": [
+        7.681398603366639,
+        -4.845836092256,
+        0.8002279993826603
+      ]
+    },
+    "center_3d": [
+      7.47299547698686,
+      -4.861913647317007,
+      0.4333190835097235
+    ],
+    "size_3d": [
+      0.4168062527595575,
+      0.03215511012201233,
+      0.7338178317458737
+    ],
+    "num_points": 936
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.20161375403404236,
+    "xyxy": [
+      50.32479476928711,
+      275.6627197265625,
+      141.00262451171875,
+      418.5858154296875
+    ],
+    "bbox_3d": {
+      "min": [
+        7.76675247740348,
+        -4.877765541037961,
+        0.05551621562894682
+      ],
+      "max": [
+        8.181498101654176,
+        -4.845444787994483,
+        0.7948591824254838
+      ]
+    },
+    "center_3d": [
+      7.974125289528828,
+      -4.861605164516222,
+      0.4251876990272153
+    ],
+    "size_3d": [
+      0.4147456242506964,
+      0.03232075304347859,
+      0.739342966796537
+    ],
+    "num_points": 1066
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.20105017721652985,
+    "xyxy": [
+      224.7244873046875,
+      270.27606201171875,
+      302.59417724609375,
+      401.858642578125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.761161578958293,
+        -4.878372255342578,
+        0.08227294023864107
+      ],
+      "max": [
+        7.182047103527318,
+        -4.835785350277419,
+        0.8078944551861686
+      ]
+    },
+    "center_3d": [
+      6.971604341242806,
+      -4.8570788028099985,
+      0.44508369771240486
+    ],
+    "size_3d": [
+      0.42088552456902484,
+      0.04258690506515883,
+      0.7256215149475276
+    ],
+    "num_points": 814
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.1969059705734253,
+    "xyxy": [
+      50.34568786621094,
+      275.37518310546875,
+      141.2779083251953,
+      418.39678955078125
+    ],
+    "bbox_3d": {
+      "min": [
+        7.76675247740348,
+        -4.877765541037961,
+        0.05551621562894682
+      ],
+      "max": [
+        8.181498101654176,
+        -4.845444787994483,
+        0.7948591824254838
+      ]
+    },
+    "center_3d": [
+      7.974125289528828,
+      -4.861605164516222,
+      0.4251876990272153
+    ],
+    "size_3d": [
+      0.4147456242506964,
+      0.03232075304347859,
+      0.739342966796537
+    ],
+    "num_points": 1066
+  },
+  {
+    "frame_index": 130,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000130.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000130.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.16119003295898438,
+    "xyxy": [
+      477.29833984375,
+      11.404876708984375,
+      621.426025390625,
+      396.9431457519531
+    ],
+    "bbox_3d": {
+      "min": [
+        4.459364734249122,
+        -5.1797041110778075,
+        0.04367787024107872
+      ],
+      "max": [
+        4.945182921015296,
+        -4.370886238137288,
+        1.7967284437744975
+      ]
+    },
+    "center_3d": [
+      4.702273827632209,
+      -4.775295174607548,
+      0.9202031570077881
+    ],
+    "size_3d": [
+      0.48581818676617416,
+      0.8088178729405193,
+      1.7530505735334188
+    ],
+    "num_points": 680
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.880134642124176,
+    "xyxy": [
+      0.4048614501953125,
+      292.3023681640625,
+      116.62716674804688,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        8.697902447098953,
+        -4.768112683906233,
+        0.17500679834530286
+      ],
+      "max": [
+        8.738747548405684,
+        -4.066941409503565,
+        0.8788095120532752
+      ]
+    },
+    "center_3d": [
+      8.718324997752319,
+      -4.417527046704899,
+      0.526908155199289
+    ],
+    "size_3d": [
+      0.040845101306731024,
+      0.7011712744026681,
+      0.7038027137079723
+    ],
+    "num_points": 1749
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.5216701030731201,
+    "xyxy": [
+      113.14303588867188,
+      292.78631591796875,
+      353.7793884277344,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        7.803660163664375,
+        -4.860318356607074,
+        0.13158865667822295
+      ],
+      "max": [
+        8.645566202504213,
+        -4.843849366610623,
+        0.7886284172887197
+      ]
+    },
+    "center_3d": [
+      8.224613183084294,
+      -4.852083861608849,
+      0.4601085369834713
+    ],
+    "size_3d": [
+      0.8419060388398378,
+      0.016468989996450745,
+      0.6570397606104967
+    ],
+    "num_points": 3604
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.505913496017456,
+    "xyxy": [
+      113.11306762695312,
+      292.9496154785156,
+      354.0927734375,
+      479.9698181152344
+    ],
+    "bbox_3d": {
+      "min": [
+        7.803660163664375,
+        -4.860318356607074,
+        0.13158865667822295
+      ],
+      "max": [
+        8.645566202504213,
+        -4.843849366610623,
+        0.7886284172887197
+      ]
+    },
+    "center_3d": [
+      8.224613183084294,
+      -4.852083861608849,
+      0.4601085369834713
+    ],
+    "size_3d": [
+      0.8419060388398378,
+      0.016468989996450745,
+      0.6570397606104967
+    ],
+    "num_points": 3604
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.49977394938468933,
+    "xyxy": [
+      355.2862548828125,
+      291.6822509765625,
+      599.6957397460938,
+      479.8551025390625
+    ],
+    "bbox_3d": {
+      "min": [
+        6.79967512739695,
+        -4.86181208633214,
+        0.1448521614986088
+      ],
+      "max": [
+        7.634477474329067,
+        -4.8454432302233625,
+        0.7924833134813629
+      ]
+    },
+    "center_3d": [
+      7.217076300863008,
+      -4.853627658277752,
+      0.46866773748998586
+    ],
+    "size_3d": [
+      0.8348023469321175,
+      0.016368856108777585,
+      0.6476311519827541
+    ],
+    "num_points": 3657
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.482654869556427,
+    "xyxy": [
+      355.43414306640625,
+      292.00970458984375,
+      599.6559448242188,
+      479.97589111328125
+    ],
+    "bbox_3d": {
+      "min": [
+        6.79967512739695,
+        -4.86181208633214,
+        0.1448521614986088
+      ],
+      "max": [
+        7.634477474329067,
+        -4.8454432302233625,
+        0.7924833134813629
+      ]
+    },
+    "center_3d": [
+      7.217076300863008,
+      -4.853627658277752,
+      0.46866773748998586
+    ],
+    "size_3d": [
+      0.8348023469321175,
+      0.016368856108777585,
+      0.6476311519827541
+    ],
+    "num_points": 3657
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.3679593503475189,
+    "xyxy": [
+      582.1314697265625,
+      15.860137939453125,
+      640.0,
+      446.66009521484375
+    ],
+    "bbox_3d": {
+      "min": [
+        6.20511763405764,
+        -5.564715017076191,
+        0.15660858058223615
+      ],
+      "max": [
+        6.495170100655537,
+        -5.482001220043287,
+        1.7925762187195877
+      ]
+    },
+    "center_3d": [
+      6.350143867356588,
+      -5.523358118559739,
+      0.9745923996509119
+    ],
+    "size_3d": [
+      0.2900524665978974,
+      0.08271379703290371,
+      1.6359676381373516
+    ],
+    "num_points": 1534
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.3266229033470154,
+    "xyxy": [
+      114.45702362060547,
+      293.27923583984375,
+      234.79656982421875,
+      479.5843505859375
+    ],
+    "bbox_3d": {
+      "min": [
+        8.265801135218412,
+        -4.859517426568965,
+        0.12699555283421737
+      ],
+      "max": [
+        8.68364672187965,
+        -4.843791285971232,
+        0.7826572943198322
+      ]
+    },
+    "center_3d": [
+      8.474723928549032,
+      -4.851654356270099,
+      0.4548264235770248
+    ],
+    "size_3d": [
+      0.4178455866612385,
+      0.015726140597733362,
+      0.6556617414856148
+    ],
+    "num_points": 1802
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.2639828026294708,
+    "xyxy": [
+      235.3115692138672,
+      293.3111572265625,
+      354.12921142578125,
+      479.51007080078125
+    ],
+    "bbox_3d": {
+      "min": [
+        7.762290142905529,
+        -4.8601876053724755,
+        0.1334551897537698
+      ],
+      "max": [
+        8.174038515810182,
+        -4.8445974498021815,
+        0.7846136173283095
+      ]
+    },
+    "center_3d": [
+      7.9681643293578555,
+      -4.8523925275873285,
+      0.45903440354103964
+    ],
+    "size_3d": [
+      0.41174837290465227,
+      0.015590155570293973,
+      0.6511584275745397
+    ],
+    "num_points": 1802
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.23300735652446747,
+    "xyxy": [
+      114.19537353515625,
+      293.79766845703125,
+      234.11740112304688,
+      479.6165771484375
+    ],
+    "bbox_3d": {
+      "min": [
+        8.265801135218412,
+        -4.859517426568965,
+        0.12699555283421737
+      ],
+      "max": [
+        8.68364672187965,
+        -4.843791285971232,
+        0.7826572943198322
+      ]
+    },
+    "center_3d": [
+      8.474723928549032,
+      -4.851654356270099,
+      0.4548264235770248
+    ],
+    "size_3d": [
+      0.4178455866612385,
+      0.015726140597733362,
+      0.6556617414856148
+    ],
+    "num_points": 1802
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.17582161724567413,
+    "xyxy": [
+      355.1387939453125,
+      292.8707275390625,
+      476.5230712890625,
+      479.6788330078125
+    ],
+    "bbox_3d": {
+      "min": [
+        7.2573770406331,
+        -4.861106891444096,
+        0.14404828928488134
+      ],
+      "max": [
+        7.675689894235865,
+        -4.845367291257489,
+        0.7906763398193576
+      ]
+    },
+    "center_3d": [
+      7.466533467434482,
+      -4.853237091350792,
+      0.46736231455211946
+    ],
+    "size_3d": [
+      0.4183128536027647,
+      0.015739600186607028,
+      0.6466280505344763
+    ],
+    "num_points": 1855
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.17280960083007812,
+    "xyxy": [
+      355.2227783203125,
+      292.6605224609375,
+      476.36444091796875,
+      480.0
+    ],
+    "bbox_3d": {
+      "min": [
+        7.2573770406331,
+        -4.861106891444096,
+        0.14404828928488134
+      ],
+      "max": [
+        7.675689894235865,
+        -4.845367291257489,
+        0.7906763398193576
+      ]
+    },
+    "center_3d": [
+      7.466533467434482,
+      -4.853237091350792,
+      0.46736231455211946
+    ],
+    "size_3d": [
+      0.4183128536027647,
+      0.015739600186607028,
+      0.6466280505344763
+    ],
+    "num_points": 1855
+  },
+  {
+    "frame_index": 140,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000140.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000140.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.15700186789035797,
+    "xyxy": [
+      476.3327941894531,
+      292.47015380859375,
+      600.412841796875,
+      479.02740478515625
+    ],
+    "bbox_3d": {
+      "min": [
+        6.75548396569672,
+        -4.86181208633214,
+        0.15047906285432744
+      ],
+      "max": [
+        7.180466480687619,
+        -4.8461500679203535,
+        0.7927242488627662
+      ]
+    },
+    "center_3d": [
+      6.96797522319217,
+      -4.853981077126247,
+      0.4716016558585468
+    ],
+    "size_3d": [
+      0.4249825149908988,
+      0.015662018411786605,
+      0.6422451860084387
+    ],
+    "num_points": 1908
+  },
+  {
+    "frame_index": 150,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000150.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000150.png",
+    "label": "shelf",
+    "raw_label": "shelf",
+    "confidence": 0.6189761161804199,
+    "xyxy": [
+      95.7330322265625,
+      254.841796875,
+      189.99853515625,
+      355.202392578125
+    ],
+    "bbox_3d": {
+      "min": [
+        4.871354176869273,
+        -4.45281983719588,
+        0.5350154450873924
+      ],
+      "max": [
+        4.9167419339463185,
+        -4.376108603563473,
+        0.9534952252365041
+      ]
+    },
+    "center_3d": [
+      4.894048055407795,
+      -4.414464220379676,
+      0.7442553351619483
+    ],
+    "size_3d": [
+      0.04538775707704534,
+      0.07671123363240628,
+      0.4184797801491117
+    ],
+    "num_points": 149
+  },
+  {
+    "frame_index": 150,
+    "rgb_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/rgb/000150.png",
+    "depth_path": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_rgbd/depth/000150.png",
+    "label": "cabinet",
+    "raw_label": "cabinet",
+    "confidence": 0.15032154321670532,
+    "xyxy": [
+      0.0,
+      224.13217163085938,
+      84.8299560546875,
+      432.3363342285156
+    ],
+    "bbox_3d": {
+      "min": [
+        3.5311868417603227,
+        -5.505359999655931,
+        0.030191303115957524
+      ],
+      "max": [
+        4.419788768730601,
+        -5.028066512383293,
+        1.0592062891712353
+      ]
+    },
+    "center_3d": [
+      3.9754878052454616,
+      -5.266713256019612,
+      0.5446987961435964
+    ],
+    "size_3d": [
+      0.8886019269702778,
+      0.47729348727263776,
+      1.0290149860552777
+    ],
+    "num_points": 692
+  }
+]

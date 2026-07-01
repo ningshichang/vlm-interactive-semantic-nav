@@ -1,0 +1,46 @@
+{
+  "label_to_id": {
+    "background": 0,
+    "chair": 1,
+    "cabinet": 2,
+    "lamp": 3,
+    "table": 4,
+    "sofa": 5,
+    "stool": 6,
+    "screen": 7,
+    "bed": 8,
+    "shelf": 9,
+    "door": 10,
+    "ball": 11,
+    "box": 12
+  },
+  "id_to_label": {
+    "0": "background",
+    "1": "chair",
+    "2": "cabinet",
+    "3": "lamp",
+    "4": "table",
+    "5": "sofa",
+    "6": "stool",
+    "7": "screen",
+    "8": "bed",
+    "9": "shelf",
+    "10": "door",
+    "11": "ball",
+    "12": "box"
+  },
+  "label_counts": {
+    "chair": 66,
+    "cabinet": 84,
+    "lamp": 13,
+    "table": 29,
+    "sofa": 39,
+    "stool": 34,
+    "screen": 26,
+    "bed": 18,
+    "shelf": 71,
+    "door": 3,
+    "ball": 8,
+    "box": 7
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "mobile_manipulator": {
+    "passable": [
+      "floor",
+      "carpet",
+      "rug",
+      "mat"
+    ],
+    "movable": [
+      "chair",
+      "box",
+      "trash bin",
+      "stool"
+    ],
+    "obstacle": [
+      "bed",
+      "closet",
+      "dresser",
+      "drawer",
+      "cabinet",
+      "table",
+      "sofa",
+      "shelf",
+      "door",
+      "screen door"
+    ],
+    "ignore": [
+      "window",
+      "mirror",
+      "picture frame",
+      "plant",
+      "vase",
+      "lamp",
+      "pillow",
+      "cloth",
+      "other item"
+    ]
+  }
+}

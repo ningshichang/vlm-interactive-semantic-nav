@@ -1,0 +1,33 @@
+{
+  "semantic_groups": {
+    "doorway": [
+      "door",
+      "doorway",
+      "open door",
+      "entrance",
+      "hallway entrance",
+      "room entrance"
+    ],
+    "sofa": [
+      "sofa",
+      "couch"
+    ],
+    "table": [
+      "table",
+      "dining table",
+      "coffee table"
+    ],
+    "chair": [
+      "chair",
+      "armchair"
+    ],
+    "cabinet": [
+      "cabinet",
+      "shelf",
+      "bookshelf"
+    ],
+    "bed": [
+      "bed"
+    ]
+  }
+}

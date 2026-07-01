@@ -1,0 +1,40 @@
+goal:
+  frame_id: map
+  query: doorway
+  x: 5.279983345878783
+  y: -5.075390530780577
+  yaw: -0.5191461142465227
+  grid_rc:
+  - 22
+  - 305
+semantic_target:
+  query: doorway
+  target_xy:
+  - 5.979983345878784
+  - -5.475390530780578
+  target_grid_rc:
+  - 14
+  - 319
+  component_area_cells: 114
+  mean_similarity: 0.28436174988746643
+  max_similarity: 0.2961963713169098
+  component_center_grid_rc_float:
+  - 13.833333333333334
+  - 319.17543859649123
+open_vocab_query:
+  clip_model: ViT-B/32
+  prompts:
+  - doorway
+  - a photo of a doorway
+  - a photo of the doorway
+  - a cropped photo of a doorway
+  - an indoor photo of a doorway
+  - a scene containing a doorway
+  top_percent: 1.5
+  min_weight: 1.0
+navigation_constraints:
+  safety_margin_m: 0.2
+  min_goal_dist_m: 0.35
+  max_goal_dist_m: 1.3
+  reachable_from_start: true
+  path_length_cells: 419

@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "label": "wall",
+    "bbox_3d": {
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        9.95,
+        0.15,
+        2.0
+      ]
+    },
+    "bbox_2d_projected": [
+      0,
+      0,
+      199,
+      3
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 2,
+    "label": "wall",
+    "bbox_3d": {
+      "min": [
+        0.0,
+        6.8,
+        0.0
+      ],
+      "max": [
+        9.95,
+        6.95,
+        2.0
+      ]
+    },
+    "bbox_2d_projected": [
+      0,
+      136,
+      199,
+      139
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 3,
+    "label": "wall",
+    "bbox_3d": {
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        0.15,
+        6.95,
+        2.0
+      ]
+    },
+    "bbox_2d_projected": [
+      0,
+      0,
+      3,
+      139
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 4,
+    "label": "wall",
+    "bbox_3d": {
+      "min": [
+        9.8,
+        0.0,
+        0.0
+      ],
+      "max": [
+        9.95,
+        6.95,
+        2.0
+      ]
+    },
+    "bbox_2d_projected": [
+      196,
+      0,
+      199,
+      139
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 5,
+    "label": "cabinet",
+    "bbox_3d": {
+      "min": [
+        4.5,
+        0.2,
+        0.0
+      ],
+      "max": [
+        5.5,
+        2.2,
+        1.5
+      ]
+    },
+    "bbox_2d_projected": [
+      90,
+      4,
+      110,
+      44
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 6,
+    "label": "chair",
+    "bbox_3d": {
+      "min": [
+        4.5,
+        2.2,
+        0.0
+      ],
+      "max": [
+        5.5,
+        3.2,
+        1.0
+      ]
+    },
+    "bbox_2d_projected": [
+      90,
+      44,
+      110,
+      64
+    ],
+    "affordance": "movable",
+    "cost_value": 180
+  },
+  {
+    "id": 7,
+    "label": "cabinet",
+    "bbox_3d": {
+      "min": [
+        4.5,
+        3.2,
+        0.0
+      ],
+      "max": [
+        5.5,
+        6.75,
+        1.5
+      ]
+    },
+    "bbox_2d_projected": [
+      90,
+      64,
+      110,
+      135
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 8,
+    "label": "table",
+    "bbox_3d": {
+      "min": [
+        6.5,
+        1.25,
+        0.0
+      ],
+      "max": [
+        8.0,
+        2.25,
+        0.9
+      ]
+    },
+    "bbox_2d_projected": [
+      130,
+      25,
+      160,
+      45
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 9,
+    "label": "sofa",
+    "bbox_3d": {
+      "min": [
+        1.75,
+        5.0,
+        0.0
+      ],
+      "max": [
+        3.5,
+        6.0,
+        0.9
+      ]
+    },
+    "bbox_2d_projected": [
+      35,
+      100,
+      70,
+      120
+    ],
+    "affordance": "obstacle",
+    "cost_value": 254
+  },
+  {
+    "id": 10,
+    "label": "box",
+    "bbox_3d": {
+      "min": [
+        7.25,
+        4.5,
+        0.0
+      ],
+      "max": [
+        7.9,
+        5.2,
+        0.6
+      ]
+    },
+    "bbox_2d_projected": [
+      145,
+      90,
+      158,
+      104
+    ],
+    "affordance": "movable",
+    "cost_value": 180
+  }
+]

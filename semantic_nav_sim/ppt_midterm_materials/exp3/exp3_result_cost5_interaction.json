@@ -1,0 +1,117 @@
+{
+  "experiment": "exp3_path_centered_corridor_soft_constraint_navigation",
+  "method": "clearance-aware weighted A* + cost-aware shortcut + constrained gradient smoothing + path-centered safety corridor",
+  "description": "The safety corridor is expanded from the selected trajectory centerline, not from obstacle boundaries. The robot must track the fixed path without online replanning.",
+  "inputs": {
+    "map_yaml": "../outputs/gazebo_fetch_soccer_ros_map/gazebo_fetch_soccer_z120.yaml",
+    "movable_mask": "../exp2_simple_affordance_ws/outputs/exp2_simple_soccer_movable_astar/soccer_ball_movable_mask.npy",
+    "poses_yaml": "/home/nsc/fetch_ws/src/fetch_semantic_nav/config/soccer_start_goal_poses.yaml",
+    "fallback_goal_yaml": "../exp1_open_vocab_vlmap_ws/outputs/open_vocab_2d_vlmap_full/queries/doorway/selected_goal_doorway.yaml"
+  },
+  "parameters": {
+    "interaction_cost": 5.0,
+    "interaction_zone_radius": 0.8,
+    "normal_desired_clearance": 0.4,
+    "interaction_desired_clearance": 0.1,
+    "clearance_weight": 10.0,
+    "shortcut_cost_ratio": 1.03,
+    "resample_spacing": 0.1,
+    "smooth_iterations": 250,
+    "smooth_alpha": 0.25,
+    "smooth_w_data": 0.12,
+    "smooth_w_smooth": 0.45,
+    "max_deviation": 0.2,
+    "smooth_allow_cost_increase_ratio": 1.02,
+    "normal_corridor_radius": 0.25,
+    "interaction_corridor_radius": 0.12,
+    "normal_speed": 0.2,
+    "interaction_speed": 0.07,
+    "waypoint_spacing": 0.15
+  },
+  "map": {
+    "resolution": 0.05,
+    "origin": [
+      -9.995016654121217,
+      -6.200390530780577,
+      0.0
+    ],
+    "shape_hw": [
+      248,
+      399
+    ]
+  },
+  "planning": {
+    "detour_success": true,
+    "detour_raw_length_m": 23.521067811865585,
+    "detour_smooth_length_m": 22.904835616680508,
+    "detour_crosses_movable": false,
+    "detour_movable_hit_count": 0,
+    "detour_smoothing": {
+      "status": "cost_aware_shortcut_plus_constrained_gradient",
+      "raw_points": 430,
+      "shortcut_points": 13,
+      "resampled_points": 239,
+      "smooth_points": 239,
+      "smooth_info": {
+        "status": "gradient_smoothing_valid",
+        "iterations": 250,
+        "alpha": 0.25,
+        "w_data": 0.12,
+        "w_smooth": 0.45,
+        "max_deviation_m": 0.2,
+        "allow_cost_increase_ratio": 1.02,
+        "accepted_updates": 55198,
+        "rejected_updates": 4052,
+        "valid_final": true
+      }
+    },
+    "interaction_success": true,
+    "interaction_raw_length_m": 12.379646455628148,
+    "interaction_smooth_length_m": 11.921933340532998,
+    "interaction_crosses_movable": true,
+    "interaction_movable_hit_count": 33,
+    "interaction_smoothing": {
+      "status": "cost_aware_shortcut_plus_constrained_gradient",
+      "raw_points": 208,
+      "shortcut_points": 10,
+      "resampled_points": 126,
+      "smooth_points": 126,
+      "smooth_info": {
+        "status": "gradient_smoothing_valid",
+        "iterations": 250,
+        "alpha": 0.25,
+        "w_data": 0.12,
+        "w_smooth": 0.45,
+        "max_deviation_m": 0.2,
+        "allow_cost_increase_ratio": 1.02,
+        "accepted_updates": 30019,
+        "rejected_updates": 981,
+        "valid_final": true
+      }
+    }
+  },
+  "decision": {
+    "detour_total_cost": 22.904835616680508,
+    "interaction_total_cost": 16.921933340533,
+    "interaction_cost": 5.0,
+    "selected_strategy": "interaction",
+    "selected_reason": "interaction_total_cost < detour_total_cost"
+  },
+  "execution_policy": {
+    "allow_online_replanning": false,
+    "allow_move_base_global_replanning": false,
+    "fixed_path_file": "outputs/exp3_path_centered_corridor/selected_path_with_speed.yaml",
+    "safety_corridor_file": "outputs/exp3_path_centered_corridor/selected_path_centered_corridor_mask.npy",
+    "on_large_tracking_error": "stop_and_report_error"
+  },
+  "outputs": {
+    "selected_path_with_speed_yaml": "outputs/exp3_path_centered_corridor/selected_path_with_speed.yaml",
+    "comparison_png": "outputs/exp3_path_centered_corridor/exp3_path_centered_corridor_comparison.png",
+    "result_json": "outputs/exp3_path_centered_corridor/exp3_path_centered_corridor_result.json",
+    "cost_sweep_csv": "outputs/exp3_path_centered_corridor/exp3_cost_sweep.csv",
+    "detour_soft_costmap_png": "outputs/exp3_path_centered_corridor/detour_soft_costmap.png",
+    "interaction_soft_costmap_png": "outputs/exp3_path_centered_corridor/interaction_soft_costmap.png",
+    "interaction_zone_mask": "outputs/exp3_path_centered_corridor/interaction_zone_mask.npy",
+    "path_centered_corridor_mask": "outputs/exp3_path_centered_corridor/selected_path_centered_corridor_mask.npy"
+  }
+}

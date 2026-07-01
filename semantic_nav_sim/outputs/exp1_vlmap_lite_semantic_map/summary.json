@@ -1,0 +1,117 @@
+{
+  "dataset_dir": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_soccer_full_rgbd",
+  "map_yaml": "outputs/gazebo_fetch_soccer_ros_map/gazebo_fetch_soccer_z120.yaml",
+  "map_image": "/home/nsc/concept-graphs/semantic_nav_sim/outputs/gazebo_fetch_soccer_ros_map/gazebo_fetch_soccer_z120.pgm",
+  "model": "/home/nsc/concept-graphs/yolov8l-world.pt",
+  "frames_total": 3592,
+  "frames_used": 360,
+  "stride": 10,
+  "conf": 0.12,
+  "classes_json": "data/vlmap_lite_exp1_classes.json",
+  "semantic_groups": {
+    "doorway": [
+      "door",
+      "doorway",
+      "open door",
+      "entrance",
+      "hallway entrance",
+      "room entrance"
+    ],
+    "sofa": [
+      "sofa",
+      "couch"
+    ],
+    "table": [
+      "table",
+      "dining table",
+      "coffee table"
+    ],
+    "chair": [
+      "chair",
+      "armchair"
+    ],
+    "cabinet": [
+      "cabinet",
+      "shelf",
+      "bookshelf"
+    ],
+    "bed": [
+      "bed"
+    ]
+  },
+  "raw_detection_stats": {
+    "door": 0,
+    "doorway": 3,
+    "open door": 0,
+    "entrance": 0,
+    "hallway entrance": 0,
+    "room entrance": 0,
+    "sofa": 169,
+    "couch": 43,
+    "table": 43,
+    "dining table": 39,
+    "coffee table": 74,
+    "chair": 316,
+    "armchair": 19,
+    "cabinet": 337,
+    "shelf": 275,
+    "bookshelf": 0,
+    "bed": 38
+  },
+  "layers": {
+    "doorway": {
+      "detections": 3,
+      "observed_cells": 124,
+      "max_score": 1.0,
+      "num_instances": 1,
+      "score_grid": "outputs/exp1_vlmap_lite_semantic_map/semantic_layers/doorway_score_grid.npy",
+      "heatmap_overlay": "outputs/exp1_vlmap_lite_semantic_map/overlays/doorway_heatmap_overlay.png"
+    },
+    "sofa": {
+      "detections": 212,
+      "observed_cells": 6051,
+      "max_score": 1.0,
+      "num_instances": 43,
+      "score_grid": "outputs/exp1_vlmap_lite_semantic_map/semantic_layers/sofa_score_grid.npy",
+      "heatmap_overlay": "outputs/exp1_vlmap_lite_semantic_map/overlays/sofa_heatmap_overlay.png"
+    },
+    "table": {
+      "detections": 156,
+      "observed_cells": 9488,
+      "max_score": 1.0,
+      "num_instances": 48,
+      "score_grid": "outputs/exp1_vlmap_lite_semantic_map/semantic_layers/table_score_grid.npy",
+      "heatmap_overlay": "outputs/exp1_vlmap_lite_semantic_map/overlays/table_heatmap_overlay.png"
+    },
+    "chair": {
+      "detections": 335,
+      "observed_cells": 10595,
+      "max_score": 1.0,
+      "num_instances": 57,
+      "score_grid": "outputs/exp1_vlmap_lite_semantic_map/semantic_layers/chair_score_grid.npy",
+      "heatmap_overlay": "outputs/exp1_vlmap_lite_semantic_map/overlays/chair_heatmap_overlay.png"
+    },
+    "cabinet": {
+      "detections": 612,
+      "observed_cells": 9276,
+      "max_score": 1.0,
+      "num_instances": 34,
+      "score_grid": "outputs/exp1_vlmap_lite_semantic_map/semantic_layers/cabinet_score_grid.npy",
+      "heatmap_overlay": "outputs/exp1_vlmap_lite_semantic_map/overlays/cabinet_heatmap_overlay.png"
+    },
+    "bed": {
+      "detections": 38,
+      "observed_cells": 5058,
+      "max_score": 1.0,
+      "num_instances": 23,
+      "score_grid": "outputs/exp1_vlmap_lite_semantic_map/semantic_layers/bed_score_grid.npy",
+      "heatmap_overlay": "outputs/exp1_vlmap_lite_semantic_map/overlays/bed_heatmap_overlay.png"
+    }
+  },
+  "outputs": {
+    "semantic_layers": "outputs/exp1_vlmap_lite_semantic_map/semantic_layers",
+    "overlays": "outputs/exp1_vlmap_lite_semantic_map/overlays",
+    "debug_detections": "outputs/exp1_vlmap_lite_semantic_map/debug_detections",
+    "semantic_instances": "outputs/exp1_vlmap_lite_semantic_map/semantic_instances.json"
+  }
+}

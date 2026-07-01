@@ -1,0 +1,100 @@
+{
+  "experiment": "exp3_soft_constraint_navigation",
+  "method": "A* + line-of-sight shortcut + constrained gradient smoothing",
+  "description": "Two candidate paths are generated offline. The final selected path is saved as fixed waypoints and must be executed without online replanning.",
+  "inputs": {
+    "map_yaml": "../outputs/gazebo_fetch_soccer_ros_map/gazebo_fetch_soccer_z120.yaml",
+    "movable_mask": "../exp2_simple_affordance_ws/outputs/exp2_simple_soccer_movable_astar/soccer_ball_movable_mask.npy",
+    "poses_yaml": "/home/nsc/fetch_ws/src/fetch_semantic_nav/config/soccer_start_goal_poses.yaml",
+    "fallback_goal_yaml": "../exp1_open_vocab_vlmap_ws/outputs/open_vocab_2d_vlmap_full/queries/doorway/selected_goal_doorway.yaml"
+  },
+  "parameters": {
+    "safety_margin": 0.1,
+    "interaction_cost": 5.0,
+    "resample_spacing": 0.1,
+    "smooth_iterations": 250,
+    "smooth_alpha": 0.25,
+    "smooth_w_data": 0.12,
+    "smooth_w_smooth": 0.45,
+    "max_deviation": 0.25,
+    "waypoint_spacing": 0.15
+  },
+  "map": {
+    "resolution": 0.05,
+    "origin": [
+      -9.995016654121217,
+      -6.200390530780577,
+      0.0
+    ],
+    "shape_hw": [
+      248,
+      399
+    ]
+  },
+  "planning": {
+    "detour_success": true,
+    "detour_raw_length_m": 22.379646455628258,
+    "detour_smooth_length_m": 22.379646455628208,
+    "detour_smoothing": {
+      "status": "raw_astar_fallback",
+      "raw_points": 408,
+      "shortcut_points": 11,
+      "resampled_points": 227,
+      "smooth_points": 408,
+      "smooth_info": {
+        "status": "gradient_smoothing_invalid",
+        "iterations": 250,
+        "alpha": 0.25,
+        "w_data": 0.12,
+        "w_smooth": 0.45,
+        "max_deviation_m": 0.25,
+        "accepted_updates": 52889,
+        "rejected_updates": 3361,
+        "valid_final": false
+      }
+    },
+    "detour_crosses_movable": false,
+    "detour_movable_hit_count": 0,
+    "interaction_success": true,
+    "interaction_raw_length_m": 11.69177848998411,
+    "interaction_smooth_length_m": 11.691778489984136,
+    "interaction_smoothing": {
+      "status": "raw_astar_fallback",
+      "raw_points": 193,
+      "shortcut_points": 7,
+      "resampled_points": 119,
+      "smooth_points": 193,
+      "smooth_info": {
+        "status": "gradient_smoothing_invalid",
+        "iterations": 250,
+        "alpha": 0.25,
+        "w_data": 0.12,
+        "w_smooth": 0.45,
+        "max_deviation_m": 0.25,
+        "accepted_updates": 26288,
+        "rejected_updates": 2962,
+        "valid_final": false
+      }
+    },
+    "interaction_crosses_movable": true,
+    "interaction_movable_hit_count": 31
+  },
+  "decision": {
+    "detour_total_cost": 22.379646455628208,
+    "interaction_total_cost": 16.691778489984138,
+    "interaction_cost": 5.0,
+    "selected_strategy": "interaction",
+    "selected_reason": "interaction_total_cost < detour_total_cost"
+  },
+  "execution_policy": {
+    "allow_online_replanning": false,
+    "allow_move_base_global_replanning": false,
+    "fixed_path_file": "outputs/exp3_soft_constraint_nav/selected_path.yaml"
+  },
+  "outputs": {
+    "selected_path_yaml": "outputs/exp3_soft_constraint_nav/selected_path.yaml",
+    "comparison_png": "outputs/exp3_soft_constraint_nav/exp3_decision_comparison.png",
+    "result_json": "outputs/exp3_soft_constraint_nav/exp3_soft_constraint_result.json",
+    "cost_sweep_csv": "outputs/exp3_soft_constraint_nav/exp3_cost_sweep.csv"
+  }
+}

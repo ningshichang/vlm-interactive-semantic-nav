@@ -1,0 +1,40 @@
+goal:
+  frame_id: map
+  query: sofa
+  x: -4.820016654121217
+  y: 1.9746094692194234
+  yaw: 2.76725903758221
+  grid_rc:
+  - 163
+  - 103
+semantic_target:
+  query: sofa
+  target_xy:
+  - -6.220016654121217
+  - 2.5246094692194223
+  target_grid_rc:
+  - 174
+  - 75
+  component_area_cells: 350
+  mean_similarity: 0.2948499917984009
+  max_similarity: 0.30633267760276794
+  component_center_grid_rc_float:
+  - 174.06285714285715
+  - 74.77142857142857
+open_vocab_query:
+  clip_model: ViT-B/32
+  prompts:
+  - sofa
+  - a photo of a sofa
+  - a photo of the sofa
+  - a cropped photo of a sofa
+  - an indoor photo of a sofa
+  - a scene containing a sofa
+  top_percent: 1.5
+  min_weight: 1.0
+navigation_constraints:
+  safety_margin_m: 0.2
+  min_goal_dist_m: 0.35
+  max_goal_dist_m: 1.3
+  reachable_from_start: true
+  path_length_cells: 220

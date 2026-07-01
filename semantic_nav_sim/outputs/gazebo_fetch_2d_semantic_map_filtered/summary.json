@@ -1,0 +1,25 @@
+{
+  "input_objects": "outputs/gazebo_fetch_semantic_object_map/objects_3d_yolo.json",
+  "map_yaml": "/home/nsc/fetch_ws/maps/gazebo_fetch_rgbd/gazebo_fetch_z120.yaml",
+  "num_input_objects": 34,
+  "num_projected_objects": 22,
+  "label_counts": {
+    "chair": 5,
+    "table": 2,
+    "shelf": 6,
+    "cabinet": 8,
+    "screen": 1
+  },
+  "min_conf": 0.25,
+  "min_detections": 2,
+  "z_min": 0.03,
+  "z_max": 1.8,
+  "footprint_padding": 0.03,
+  "outputs": {
+    "semantic_grid": "outputs/gazebo_fetch_2d_semantic_map_filtered/semantic_grid.npy",
+    "object_id_grid": "outputs/gazebo_fetch_2d_semantic_map_filtered/object_id_grid.npy",
+    "semantic_objects_2d": "outputs/gazebo_fetch_2d_semantic_map_filtered/semantic_objects_2d.json",
+    "semantic_label_legend": "outputs/gazebo_fetch_2d_semantic_map_filtered/semantic_label_legend.json",
+    "semantic_map_overlay": "outputs/gazebo_fetch_2d_semantic_map_filtered/semantic_map_overlay.png"
+  }
+}

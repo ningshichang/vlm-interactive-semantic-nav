@@ -1,0 +1,37 @@
+# Large data files
+*.bag
+*.db3
+*.ply
+*.pcd
+*.npy
+*.npz
+*.pkl
+*.pkl.gz
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ROS / build
+build/
+devel/
+install/
+log/
+.catkin_tools/
+
+# System
+.DS_Store
+*.swp
+*.tmp
+
+# Video
+*.mp4
+*.avi
+*.mov

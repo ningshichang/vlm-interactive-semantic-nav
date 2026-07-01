@@ -1,0 +1,36 @@
+{
+  "affordance_dir": "outputs/final_soccer_affordance_map",
+  "ball_center_grid_rc": [
+    74,
+    157
+  ],
+  "movable_cells": 192,
+  "start_rc": [
+    62,
+    157
+  ],
+  "goal_rc": [
+    80,
+    151
+  ],
+  "baseline_success": true,
+  "baseline_cost": 339.15432893255087,
+  "baseline_path_length_cells": 324,
+  "baseline_crosses_movable": false,
+  "baseline_cross_movable_cells": 0,
+  "affordance_success": true,
+  "affordance_cost": 43.62741699796951,
+  "affordance_path_length_cells": 25,
+  "affordance_crosses_movable": true,
+  "affordance_cross_movable_cells": 13,
+  "visualization": "outputs/final_soccer_planning_test/planning_comparison.png",
+  "legend": {
+    "white": "free",
+    "black": "obstacle",
+    "green": "movable soccer ball",
+    "red_path": "baseline path, movable treated as obstacle",
+    "blue_path": "affordance path, movable allowed",
+    "yellow_dot": "start",
+    "cyan_dot": "goal"
+  }
+}

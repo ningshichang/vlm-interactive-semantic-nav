@@ -1,0 +1,24 @@
+{
+  "dataset": "/home/nsc/ConceptGraphs_data/GazeboFetch/small_house_soccer_full_rgbd",
+  "model": "/home/nsc/concept-graphs/yolov8l-world.pt",
+  "num_frames_total": 3592,
+  "frame_stride": 3,
+  "num_raw_detections_3d": 4765,
+  "num_objects": 398,
+  "label_counter_raw_3d": {
+    "chair": 963,
+    "cabinet": 1130,
+    "lamp": 48,
+    "table": 331,
+    "sofa": 649,
+    "stool": 326,
+    "screen": 126,
+    "bed": 113,
+    "shelf": 953,
+    "door": 6,
+    "ball": 111,
+    "box": 9
+  },
+  "output_objects": "outputs/gazebo_fetch_soccer_semantic_object_map_full/objects_3d_yolo.json",
+  "output_raw_detections": "outputs/gazebo_fetch_soccer_semantic_object_map_full/raw_detections_3d.json"
+}

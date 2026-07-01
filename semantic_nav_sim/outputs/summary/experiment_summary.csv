@@ -1,0 +1,4 @@
+method,robot_type,stage,success,path_length,movable_cells,unknown_cells,action_count,moved_objects
+Mobile base only,mobile_base_only,planning,False,,,,0,
+Affordance-aware planning,mobile_manipulator,before_interaction,True,173,21,0,1,chair
+Interactive replanning,mobile_manipulator,after_interaction,True,175,0,0,1,chair

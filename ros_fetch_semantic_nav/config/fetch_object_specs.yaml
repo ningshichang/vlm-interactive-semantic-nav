@@ -1,0 +1,33 @@
+objects:
+  - object_id: 0
+    label: left_region
+    cx_ratio: 0.30
+    cy_ratio: 0.50
+    w_ratio: 0.22
+    h_ratio: 0.30
+    affordance: obstacle
+    traversability: non_traversable
+    interaction: avoid
+    nav_policy: do_not_goal_inside
+
+  - object_id: 1
+    label: center_region
+    cx_ratio: 0.50
+    cy_ratio: 0.50
+    w_ratio: 0.22
+    h_ratio: 0.30
+    affordance: target
+    traversability: approachable
+    interaction: observe
+    nav_policy: navigate_near
+
+  - object_id: 2
+    label: right_region
+    cx_ratio: 0.70
+    cy_ratio: 0.50
+    w_ratio: 0.22
+    h_ratio: 0.30
+    affordance: movable
+    traversability: conditionally_traversable
+    interaction: move_if_needed
+    nav_policy: navigate_near_or_interact

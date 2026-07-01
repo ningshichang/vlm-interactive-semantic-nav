@@ -1,0 +1,299 @@
+{
+  "source_pcd": "/home/nsc/ConceptGraphs_data/Replica/office2/exps/s_mapping_stride10/pcd_s_mapping_stride10.pkl.gz",
+  "map_info": {
+    "resolution": 0.02,
+    "origin": [
+      -3.1983771575718176,
+      -1.8911647706338144
+    ],
+    "width": 314,
+    "height": 361,
+    "room_border_cells": 8,
+    "inner_margin_cells": 18,
+    "note": "Room interior is approximated by a filled room mask; object footprints are projected from ConceptGraphs pcd_np, not bbox."
+  },
+  "start_grid": [
+    37,
+    22
+  ],
+  "goal_grid": [
+    268,
+    287
+  ],
+  "baseline": {
+    "success": true,
+    "path_length": 497
+  },
+  "semantic": {
+    "success": true,
+    "path_length": 497,
+    "movable_cells": 0
+  },
+  "crossed_movable_objects": [],
+  "objects": [
+    {
+      "id": 0,
+      "label": "box",
+      "raw_label": "tissue box",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 443
+    },
+    {
+      "id": 1,
+      "label": "chair",
+      "raw_label": "chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 13033
+    },
+    {
+      "id": 2,
+      "label": "chair",
+      "raw_label": "folded chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 3754
+    },
+    {
+      "id": 3,
+      "label": "chair",
+      "raw_label": "chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 17697
+    },
+    {
+      "id": 4,
+      "label": "chair",
+      "raw_label": "chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 2927
+    },
+    {
+      "id": 5,
+      "label": "box",
+      "raw_label": "tissue box",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 428
+    },
+    {
+      "id": 6,
+      "label": "chair",
+      "raw_label": "sofa chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 9066
+    },
+    {
+      "id": 8,
+      "label": "chair",
+      "raw_label": "chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 3561
+    },
+    {
+      "id": 11,
+      "label": "chair",
+      "raw_label": "chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 44
+    },
+    {
+      "id": 13,
+      "label": "chair",
+      "raw_label": "chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 1958
+    },
+    {
+      "id": 14,
+      "label": "chair",
+      "raw_label": "sofa chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 4633
+    },
+    {
+      "id": 18,
+      "label": "box",
+      "raw_label": "tissue box",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 194
+    },
+    {
+      "id": 20,
+      "label": "box",
+      "raw_label": "paper bag",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 468
+    },
+    {
+      "id": 28,
+      "label": "chair",
+      "raw_label": "folded chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 4238
+    },
+    {
+      "id": 34,
+      "label": "stool",
+      "raw_label": "stool",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 10954
+    },
+    {
+      "id": 46,
+      "label": "chair",
+      "raw_label": "sofa chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 2651
+    },
+    {
+      "id": 47,
+      "label": "chair",
+      "raw_label": "sofa chair",
+      "nav_type": "movable",
+      "cost_value": 180,
+      "num_points": 2323
+    },
+    {
+      "id": 7,
+      "label": "desk",
+      "raw_label": "desk",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 20109
+    },
+    {
+      "id": 9,
+      "label": "table",
+      "raw_label": "coffee table",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 5528
+    },
+    {
+      "id": 10,
+      "label": "door",
+      "raw_label": "closet door",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 1140
+    },
+    {
+      "id": 21,
+      "label": "wall",
+      "raw_label": "wall",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 85634
+    },
+    {
+      "id": 26,
+      "label": "door",
+      "raw_label": "closet door",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 10461
+    },
+    {
+      "id": 33,
+      "label": "wall",
+      "raw_label": "wall",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 52409
+    },
+    {
+      "id": 35,
+      "label": "wall",
+      "raw_label": "closet wall",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 7821
+    },
+    {
+      "id": 36,
+      "label": "sofa",
+      "raw_label": "couch",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 56393
+    },
+    {
+      "id": 39,
+      "label": "table",
+      "raw_label": "coffee table",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 1088
+    },
+    {
+      "id": 43,
+      "label": "table",
+      "raw_label": "coffee table",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 12025
+    },
+    {
+      "id": 48,
+      "label": "cabinet",
+      "raw_label": "storage organizer",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 4154
+    },
+    {
+      "id": 49,
+      "label": "dresser",
+      "raw_label": "dresser",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 4039
+    },
+    {
+      "id": 50,
+      "label": "cabinet",
+      "raw_label": "cabinet",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 4017
+    },
+    {
+      "id": 52,
+      "label": "sofa",
+      "raw_label": "couch",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 10451
+    },
+    {
+      "id": 60,
+      "label": "wall",
+      "raw_label": "wall",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 23719
+    },
+    {
+      "id": 64,
+      "label": "table",
+      "raw_label": "coffee table",
+      "nav_type": "obstacle",
+      "cost_value": 254,
+      "num_points": 1993
+    }
+  ]
+}

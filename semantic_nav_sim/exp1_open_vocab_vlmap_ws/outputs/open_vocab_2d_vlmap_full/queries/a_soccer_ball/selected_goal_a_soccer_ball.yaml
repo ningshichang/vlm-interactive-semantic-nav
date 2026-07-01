@@ -1,0 +1,40 @@
+goal:
+  frame_id: map
+  query: a soccer ball
+  x: -4.120016654121217
+  y: -2.175390530780577
+  yaw: -0.9420000403794635
+  grid_rc:
+  - 80
+  - 117
+semantic_target:
+  query: a soccer ball
+  target_xy:
+  - -3.720016654121217
+  - -2.7253905307805772
+  target_grid_rc:
+  - 69
+  - 125
+  component_area_cells: 527
+  mean_similarity: 0.30843213200569153
+  max_similarity: 0.3407851457595825
+  component_center_grid_rc_float:
+  - 68.82352941176471
+  - 125.15559772296015
+open_vocab_query:
+  clip_model: ViT-B/32
+  prompts:
+  - a soccer ball
+  - a photo of a a soccer ball
+  - a photo of the a soccer ball
+  - a cropped photo of a a soccer ball
+  - an indoor photo of a a soccer ball
+  - a scene containing a a soccer ball
+  top_percent: 2.0
+  min_weight: 0.5
+navigation_constraints:
+  safety_margin_m: 0.15
+  min_goal_dist_m: 0.25
+  max_goal_dist_m: 1.2
+  reachable_from_start: true
+  path_length_cells: 16

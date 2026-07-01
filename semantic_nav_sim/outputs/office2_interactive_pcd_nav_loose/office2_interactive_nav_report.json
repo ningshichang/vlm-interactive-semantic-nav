@@ -1,0 +1,90 @@
+{
+  "source_pcd": "/home/nsc/ConceptGraphs_data/Replica/office2/exps/s_mapping_stride10/pcd_s_mapping_stride10.pkl.gz",
+  "map_info": {
+    "resolution": 0.02,
+    "origin": [
+      -3.1983771575718176,
+      -1.8911647706338144
+    ],
+    "width": 314,
+    "height": 361,
+    "outer_wall": "convex hull virtual wall from projected point cloud"
+  },
+  "selected_candidate": {
+    "object_id": 6,
+    "label": "chair",
+    "raw_label": "sofa chair",
+    "start_grid": [
+      294,
+      142
+    ],
+    "goal_grid": [
+      351,
+      142
+    ],
+    "hit_cells": 41,
+    "baseline_success": false,
+    "baseline_len": null,
+    "semantic_len": 58
+  },
+  "baseline": {
+    "success": false,
+    "path_length": null
+  },
+  "initial_semantic": {
+    "success": true,
+    "path_length": 58,
+    "movable_cells": 41
+  },
+  "crossed_movable_objects": [
+    {
+      "id": 6,
+      "label": "chair",
+      "raw_label": "sofa chair",
+      "hit_cell_count": 41,
+      "action": "move_object_out_of_path"
+    },
+    {
+      "id": 8,
+      "label": "chair",
+      "raw_label": "chair",
+      "hit_cell_count": 8,
+      "action": "move_object_out_of_path"
+    }
+  ],
+  "actions": [
+    {
+      "action_type": "move_object",
+      "object_id": 6,
+      "label": "chair",
+      "reason": "object lies on the planned path and is movable",
+      "expected_effect": "clear the path and replan"
+    },
+    {
+      "action_type": "move_object",
+      "object_id": 8,
+      "label": "chair",
+      "reason": "object lies on the planned path and is movable",
+      "expected_effect": "clear the path and replan"
+    }
+  ],
+  "after_interaction": {
+    "success": true,
+    "path_length": 58,
+    "remaining_crossed_movable_objects": [
+      {
+        "id": 6,
+        "label": "chair",
+        "raw_label": "sofa chair",
+        "hit_cell_count": 41
+      },
+      {
+        "id": 8,
+        "label": "chair",
+        "raw_label": "chair",
+        "hit_cell_count": 8
+      }
+    ]
+  },
+  "num_candidates": 104
+}

@@ -1,0 +1,56 @@
+{
+  "semantic_dir": "outputs/gazebo_fetch_2d_semantic_map_filtered",
+  "map_yaml": "/home/nsc/fetch_ws/maps/gazebo_fetch_rgbd/gazebo_fetch_z120.yaml",
+  "rules": "data/affordance_rules_soccer_only.json",
+  "label_affordance": {
+    "chair": "obstacle",
+    "table": "obstacle",
+    "shelf": "obstacle",
+    "cabinet": "obstacle",
+    "screen": "obstacle"
+  },
+  "label_cell_counts": {
+    "chair": 1053,
+    "table": 897,
+    "shelf": 1061,
+    "cabinet": 503,
+    "screen": 60
+  },
+  "num_affordance_objects": 22,
+  "object_affordance_counts": {
+    "obstacle": 22
+  },
+  "class_summary": {
+    "free": {
+      "class_value": 0,
+      "cost_value": 0,
+      "cells": 24793,
+      "area_m2": 61.98250000000001
+    },
+    "movable": {
+      "class_value": 1,
+      "cost_value": 120,
+      "cells": 0,
+      "area_m2": 0.0
+    },
+    "obstacle": {
+      "class_value": 2,
+      "cost_value": 254,
+      "cells": 9074,
+      "area_m2": 22.685000000000006
+    },
+    "unknown": {
+      "class_value": 3,
+      "cost_value": 80,
+      "cells": 0,
+      "area_m2": 0.0
+    }
+  },
+  "outputs": {
+    "affordance_class_grid": "outputs/gazebo_fetch_affordance_map_soccer_only/affordance_class_grid.npy",
+    "affordance_cost_grid": "outputs/gazebo_fetch_affordance_map_soccer_only/affordance_cost_grid.npy",
+    "affordance_objects_2d": "outputs/gazebo_fetch_affordance_map_soccer_only/affordance_objects_2d.json",
+    "affordance_map_overlay": "outputs/gazebo_fetch_affordance_map_soccer_only/affordance_map_overlay.png",
+    "affordance_costmap": "outputs/gazebo_fetch_affordance_map_soccer_only/affordance_costmap.png"
+  }
+}

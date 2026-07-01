@@ -1,0 +1,47 @@
+{
+  "ground_robot": {
+    "passable": [
+      "floor",
+      "carpet",
+      "rug",
+      "mat"
+    ],
+    "movable": [
+      "chair",
+      "box",
+      "trash bin",
+      "stool"
+    ],
+    "obstacle": [
+      "wall",
+      "cabinet",
+      "table",
+      "sofa",
+      "bed",
+      "shelf",
+      "door"
+    ]
+  },
+  "mobile_manipulator": {
+    "passable": [
+      "floor",
+      "carpet",
+      "rug",
+      "mat"
+    ],
+    "movable": [
+      "chair",
+      "box",
+      "trash bin",
+      "stool",
+      "small table"
+    ],
+    "obstacle": [
+      "wall",
+      "cabinet",
+      "sofa",
+      "bed",
+      "shelf"
+    ]
+  }
+}

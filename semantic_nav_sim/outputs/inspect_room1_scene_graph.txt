@@ -1,0 +1,238 @@
+Inspecting: /home/nsc/ConceptGraphs_data/Replica/room1/scene_graph_ram_accumu_samvitb.json
+root: type=<class 'dict'>
+  dict keys: ['scene_id', 'source_result', 'num_nodes', 'num_edges', 'nodes', 'edges']
+  scene_id: 'room1'
+  source_result: '/home/nsc/ConceptGraphs_data/Replica/room1/pcd_saves/full_pcd_ram_accumu_samvitb_ram_accumu_samvitb_stride20_maskconf0. ...
+  num_nodes: 32
+  num_edges: 83
+  nodes: type=<class 'list'>
+    length: 32
+    [0]: type=<class 'dict'>
+      dict keys: ['id', 'label', 'num_detections', 'num_points', 'center', 'bbox_min', 'bbox_max', 'size']
+      id: 0
+      label: 'plant'
+      num_detections: 47
+      num_points: 1311
+      center: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_min: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_max: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      size: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+    [1]: type=<class 'dict'>
+      dict keys: ['id', 'label', 'num_detections', 'num_points', 'center', 'bbox_min', 'bbox_max', 'size']
+      id: 1
+      label: 'mirror'
+      num_detections: 45
+      num_points: 1902
+      center: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_min: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_max: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      size: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+    [2]: type=<class 'dict'>
+      dict keys: ['id', 'label', 'num_detections', 'num_points', 'center', 'bbox_min', 'bbox_max', 'size']
+      id: 2
+      label: 'vase'
+      num_detections: 30
+      num_points: 287
+      center: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_min: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_max: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      size: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+    [3]: type=<class 'dict'>
+      dict keys: ['id', 'label', 'num_detections', 'num_points', 'center', 'bbox_min', 'bbox_max', 'size']
+      id: 3
+      label: 'window'
+      num_detections: 56
+      num_points: 12941
+      center: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_min: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_max: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      size: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+    [4]: type=<class 'dict'>
+      dict keys: ['id', 'label', 'num_detections', 'num_points', 'center', 'bbox_min', 'bbox_max', 'size']
+      id: 4
+      label: 'drawer'
+      num_detections: 165
+      num_points: 3105
+      center: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_min: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      bbox_max: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+      size: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'float'>
+          ... max depth reached
+        [1]: type=<class 'float'>
+          ... max depth reached
+        [2]: type=<class 'float'>
+          ... max depth reached
+  edges: type=<class 'list'>
+    length: 83
+    [0]: type=<class 'dict'>
+      dict keys: ['source', 'target', 'relation', 'score', 'distance']
+      source: 0
+      target: 1
+      relation: 'near'
+      score: 0.7287
+      distance: 0.3722
+    [1]: type=<class 'dict'>
+      dict keys: ['source', 'target', 'relation', 'score', 'distance']
+      source: 0
+      target: 2
+      relation: 'near'
+      score: 0.7857
+      distance: 0.2727
+    [2]: type=<class 'dict'>
+      dict keys: ['source', 'target', 'relation', 'score', 'distance']
+      source: 0
+      target: 5
+      relation: 'near'
+      score: 0.7213
+      distance: 0.3865
+    [3]: type=<class 'dict'>
+      dict keys: ['source', 'target', 'relation', 'score', 'distance']
+      source: 0
+      target: 6
+      relation: 'near'
+      score: 0.721
+      distance: 0.387
+    [4]: type=<class 'dict'>
+      dict keys: ['source', 'target', 'relation', 'score', 'distance']
+      source: 0
+      target: 7
+      relation: 'near'
+      score: 0.6336
+      distance: 0.5782
+
+Done.

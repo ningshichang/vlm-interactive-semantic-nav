@@ -1,0 +1,5 @@
+query,path_success,path_cells,goal_x,goal_y,component_area,selection
+doorway,True,404,5.279983345878783,-5.075390530780577,114,best_connected_component
+table,True,396,5.579983345878784,-2.425390530780577,53,best_connected_component
+chair,True,85,-7.570016654121217,-4.575390530780577,96,best_connected_component
+soccer ball,True,9,-2.970016654121217,-2.425390530780577,267,best_connected_component

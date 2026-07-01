@@ -1,0 +1,552 @@
+Inspecting: /home/nsc/ConceptGraphs_data/Replica/room1/pcd_saves/full_pcd_minimal_overlap_maskconf0.25_simsum1.2_dbscan.1_post.pkl.gz
+root: type=<class 'dict'>
+  dict keys: ['objects', 'bg_objects', 'cfg', 'class_names', 'class_colors']
+  objects: type=<class 'list'>
+    length: 11
+    [0]: type=<class 'dict'>
+      dict keys: ['image_idx', 'mask_idx', 'color_path', 'class_name', 'class_id', 'num_detections', 'mask', 'xyxy', 'conf', 'n_points', 'pixel_area', 'contain_number', 'inst_color', 'is_background', 'clip_ft', 'text_ft', 'pcd_np', 'bbox_np', 'pcd_color_np']
+      image_idx: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      mask_idx: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      color_path: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+        [3]: type=<class 'str'>
+          ... max depth reached
+        [4]: type=<class 'str'>
+          ... max depth reached
+      class_name: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+        [3]: type=<class 'str'>
+          ... max depth reached
+        [4]: type=<class 'str'>
+          ... max depth reached
+      class_id: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      num_detections: 6
+      mask: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [3]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [4]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      xyxy: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [3]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [4]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      conf: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [1]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [2]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [3]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [4]: type=<class 'numpy.float32'>
+          ... max depth reached
+      n_points: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+    [1]: type=<class 'dict'>
+      dict keys: ['image_idx', 'mask_idx', 'color_path', 'class_name', 'class_id', 'num_detections', 'mask', 'xyxy', 'conf', 'n_points', 'pixel_area', 'contain_number', 'inst_color', 'is_background', 'clip_ft', 'text_ft', 'pcd_np', 'bbox_np', 'pcd_color_np']
+      image_idx: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      mask_idx: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      color_path: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+        [3]: type=<class 'str'>
+          ... max depth reached
+        [4]: type=<class 'str'>
+          ... max depth reached
+      class_name: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+        [3]: type=<class 'str'>
+          ... max depth reached
+        [4]: type=<class 'str'>
+          ... max depth reached
+      class_id: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      num_detections: 5
+      mask: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [3]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [4]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      xyxy: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [3]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [4]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      conf: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [1]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [2]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [3]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [4]: type=<class 'numpy.float32'>
+          ... max depth reached
+      n_points: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+    [2]: type=<class 'dict'>
+      dict keys: ['image_idx', 'mask_idx', 'color_path', 'class_name', 'class_id', 'num_detections', 'mask', 'xyxy', 'conf', 'n_points', 'pixel_area', 'contain_number', 'inst_color', 'is_background', 'clip_ft', 'text_ft', 'pcd_np', 'bbox_np', 'pcd_color_np']
+      image_idx: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+      mask_idx: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+      color_path: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+      class_name: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+      class_id: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+      num_detections: 3
+      mask: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      xyxy: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      conf: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [1]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [2]: type=<class 'numpy.float32'>
+          ... max depth reached
+      n_points: type=<class 'list'>
+        length: 3
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+    [3]: type=<class 'dict'>
+      dict keys: ['image_idx', 'mask_idx', 'color_path', 'class_name', 'class_id', 'num_detections', 'mask', 'xyxy', 'conf', 'n_points', 'pixel_area', 'contain_number', 'inst_color', 'is_background', 'clip_ft', 'text_ft', 'pcd_np', 'bbox_np', 'pcd_color_np']
+      image_idx: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      mask_idx: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      color_path: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+        [3]: type=<class 'str'>
+          ... max depth reached
+        [4]: type=<class 'str'>
+          ... max depth reached
+      class_name: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+        [3]: type=<class 'str'>
+          ... max depth reached
+        [4]: type=<class 'str'>
+          ... max depth reached
+      class_id: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      num_detections: 5
+      mask: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [3]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [4]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      xyxy: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [3]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [4]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      conf: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [1]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [2]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [3]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [4]: type=<class 'numpy.float32'>
+          ... max depth reached
+      n_points: type=<class 'list'>
+        length: 5
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+    [4]: type=<class 'dict'>
+      dict keys: ['image_idx', 'mask_idx', 'color_path', 'class_name', 'class_id', 'num_detections', 'mask', 'xyxy', 'conf', 'n_points', 'pixel_area', 'contain_number', 'inst_color', 'is_background', 'clip_ft', 'text_ft', 'pcd_np', 'bbox_np', 'pcd_color_np']
+      image_idx: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      mask_idx: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      color_path: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+        [3]: type=<class 'str'>
+          ... max depth reached
+        [4]: type=<class 'str'>
+          ... max depth reached
+      class_name: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'str'>
+          ... max depth reached
+        [1]: type=<class 'str'>
+          ... max depth reached
+        [2]: type=<class 'str'>
+          ... max depth reached
+        [3]: type=<class 'str'>
+          ... max depth reached
+        [4]: type=<class 'str'>
+          ... max depth reached
+      class_id: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+      num_detections: 6
+      mask: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [3]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [4]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      xyxy: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [1]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [2]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [3]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+        [4]: type=<class 'numpy.ndarray'>
+          ... max depth reached
+      conf: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [1]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [2]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [3]: type=<class 'numpy.float32'>
+          ... max depth reached
+        [4]: type=<class 'numpy.float32'>
+          ... max depth reached
+      n_points: type=<class 'list'>
+        length: 6
+        [0]: type=<class 'int'>
+          ... max depth reached
+        [1]: type=<class 'int'>
+          ... max depth reached
+        [2]: type=<class 'int'>
+          ... max depth reached
+        [3]: type=<class 'int'>
+          ... max depth reached
+        [4]: type=<class 'int'>
+          ... max depth reached
+  bg_objects: type=<class 'list'>
+    length: 0
+  cfg: type=<class 'omegaconf.dictconfig.DictConfig'>
+    value: {'dataset_root': PosixPath('/home/nsc/ConceptGraphs_data/Replica'), 'dataset_config': PosixPath('/home/nsc/concept-graph ...
+  class_names: type=<class 'list'>
+    length: 1
+    [0]: type=<class 'str'>
+      value: 'item'
+  class_colors: type=<class 'dict'>
+    dict keys: ['0', '-1']
+    0: type=<class 'list'>
+      length: 3
+      [0]: type=<class 'float'>
+        value: 0.8901960784313725
+      [1]: type=<class 'float'>
+        value: 0.7647058823529411
+      [2]: type=<class 'float'>
+        value: 0.9215686274509803
+    -1: type=<class 'list'>
+      length: 3
+      [0]: type=<class 'int'>
+        value: 0
+      [1]: type=<class 'int'>
+        value: 0
+      [2]: type=<class 'int'>
+        value: 0
+
+Done.
